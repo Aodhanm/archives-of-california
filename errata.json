@@ -3881,5 +3881,117 @@
   "was": "year 1793; date_text '1793/94-08-12'; date_confidence year; theme 'needs-reread'",
   "reads": "1803, not 1793, and the content proves it independently of the digits. Heading at n88 (stamp 89 / pencil 88): «803 - Ag.to 12 - S.n Fran.co / James Rowan á José Argüello: Permiso p.a reparar la Frgta., y le relata sus batallas con los Indios». ⭐ The narrative at n90 recounts the taking of the ship «Boston»: «tomado la frgta. 'Boston,' la dha. frgta. despues de haber sido en el P.to 4 dias el dho. Cap.n de Indios con el Cap.n del Barco». The Boston was seized at Nootka in MARCH 1803, so a report of 12 August relating it cannot be 1793. The same passage gives the cause of the quarrel: the captain told the Indian captain that he «parecía hombre muy bajo», and was answered with the word «Picegue», which the document glosses as meaning «hombre malo» in his language. ⚠ That gloss is the document's own; it is not a locked rendering. date_confidence raised to exact and the 'needs-reread' theme cleared.",
   "note": "Leaf read 2026-11-25 (1 reader). Catalogued span n88-94 is CORRECT."
+ },
+ {
+  "key": "ca26-d1014-n274",
+  "vol": "26",
+  "doc": "1014",
+  "type": "catalog-correction",
+  "was": "Summary: 'aprueba el arresto de los 14 extranjeros por la escolta de San Juan Capistrano'.",
+  "reads": "The leaf reads FOUR, not fourteen. Arrillaga's letterbook: 'Enterado de haberse aprehendido á los cuatro prisioneros Anglo-Americanos de la Fragata Peacock' (Jun 30 1806), then 'Aprobando el arresto de los 4 extrangeros por la Escolta de San Juan Capistrano' (Jul 1). The four Peacock Anglo-Americans are the four foreigners arrested.",
+  "note": "14 → 4; the Peacock here is an American otter-trade vessel, not the later USS Peacock.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n274",
+  "leaves_read": [
+   "n274"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca26-d147-n44",
+  "vol": "26",
+  "doc": "147",
+  "type": "catalog-correction",
+  "was": "Ship rendered 'Flora'.",
+  "reads": "Savage transcribed the ship 'Bora (sic)'. An American frigate whose Capt. Isaac was allowed ashore armed (2 pistols, 5 men with rifles) at the Ensenada de San Pedro; Solá rebukes Sgt. Cota and judges her 'uno de los muchos buques contrabandistas Am.s q.e andan en la Costa' (20 Jan 1817).",
+  "note": "Ship name is the manuscript's, marked sic; 'Flora' is the catalogue's guess.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n44",
+  "leaves_read": [
+   "n44"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca49-d978-n361",
+  "vol": "49",
+  "doc": "978",
+  "type": "catalog-correction",
+  "was": "Summary: ~200–300 persons entered Los Angeles, 11 'hijos del país'.",
+  "reads": "The leaf: 200 persons reached Los Angeles at the end of January 1842, of whom 'solo cuarenta fueron estrangeros y los demás hijos del país' (only 40 foreigners; the rest, ~160, natives), all with New Mexico passports; plus a separate party of 50 'Cazadores Americanos' on the Colorado and the Gila.",
+  "note": "200 (not 200–300); 40 foreigners / ~160 natives (not 11).",
+  "ia": "https://archive.org/details/168036065_81_11/page/n361",
+  "leaves_read": [
+   "n361"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d492-n353",
+  "vol": "63",
+  "doc": "492",
+  "type": "catalog-correction",
+  "was": "Victim named 'Agustín Olvera'.",
+  "reads": "The leaf names the victim Agustín Dávila (Benjamin Foxen, English, tried for the killing). Savage wrote the killing '22 de Mayo de 1848', a slip for 1844 (the accusation was made 5 Apr 1848, the special tribunal named 11 May 1848).",
+  "note": "Victim Olvera → Dávila; and the '1848' death date is a Savage slip for 1844.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n353",
+  "leaves_read": [
+   "n353"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca26-d1208-n437",
+  "vol": "26",
+  "doc": "1208",
+  "type": "reading",
+  "was": "Summary speculates the ship is a '[¿Halcyon, americano?]'.",
+  "reads": "The leaf reads 'se cree sea una Fragata rusa de siete cañones' — a RUSSIAN frigate of seven guns (with Russian-contract otter hunters), not the American Halcyon. The ship name in the hand is uncertain.",
+  "note": "Not American; the 'Halcyon/americano' identification is the cataloguer's guess, contradicted by the leaf.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n437",
+  "leaves_read": [
+   "n437"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca33-d129-n90",
+  "vol": "33",
+  "doc": "129",
+  "type": "date",
+  "was": "Dated ~1844.",
+  "reads": "The heading reads '1841 = Sin fecha ni lugar'. Sutter's declarations of attempts on his life (a truncated document to Gov. Alvarado) date to 1841.",
+  "note": "~1844 → 1841.",
+  "ia": "https://archive.org/details/168036073_80_15/page/n90",
+  "leaves_read": [
+   "n90"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca57-d135-n159",
+  "vol": "57",
+  "doc": "135",
+  "type": "date",
+  "was": "Bocanegra's order barring American settlers dated 5 Oct 1843.",
+  "reads": "The leaf dates the bar-settlers order 9 October 1843 (p.96). 4 October (p.95) is Gen. Valentín Canalizo's assumption of the interim presidency; 11 October is the landing-ticket order.",
+  "note": "Oct 5 → Oct 9.",
+  "ia": "https://archive.org/details/bancarchca_81_19/page/n159",
+  "leaves_read": [
+   "n159"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d498-n359",
+  "vol": "63",
+  "doc": "498",
+  "type": "caution",
+  "was": "Summary describes the 1837 Majors naturalization proceedings.",
+  "reads": "The leaf at scan n359 (Savage p.357) shows an 1848 document: the end of a jurisdiction dispute, then 'Bandini al Gob.r Mason' dated 12 June 1848. The summary (1837 Majors naturalization) and the page pointer (1848) disagree; the Majors leaf has not been relocated.",
+  "note": "UNRESOLVED mismatch: summary/scan point to different documents and dates.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n359",
+  "leaves_read": [
+   "n359"
+  ],
+  "logged": "2026-12"
  }
 ]
