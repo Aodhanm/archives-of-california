@@ -3993,5 +3993,105 @@
    "n359"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d228-n128",
+  "vol": "63",
+  "doc": "228",
+  "type": "date",
+  "was": "Dated 31 Dec 1847 (confidence: exact).",
+  "reads": "The heading reads '1847 .... no date - Benicia City (Endors.d rec.d Dec. 31. 1847)'. The petition of E. H. Von Pfister, Stephen Cooper & 26 others is undated; 31 December 1847 is the date of receipt recorded in the endorsement.",
+  "note": "Exact 1847-12-31 → undated (1847), received 31 Dec 1847.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n128",
+  "leaves_read": [
+   "n128"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d228-n129",
+  "vol": "63",
+  "doc": "228",
+  "type": "catalog-correction",
+  "was": "Summary: '…thence up to the head of the present dist. of Sonoma, up the Sacramento to head of the mountain, & to place of beginning incl. rancho of Captain Emery on the Napa river'.",
+  "reads": "The boundary continues on n129: 'thence up the Sacramento to the head of the present dist. of Sonoma; thence with the top of the Mountain to the Gap or Valley leading from Suisun to the Soscol ranch; thence with the place to place of beginning including ranch of Caystano Juarz[?] on the Napa river.'",
+  "note": "'Captain Emery' → 'Caystano Juarz[?]' (Savage's hand; the surname's letters are uncertain; probably Cayetano Juárez, an inference not a reading); the omitted leg to the Gap or Valley between Suisun and the Soscol ranch restored.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n129",
+  "leaves_read": [
+   "n129"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d228-pin",
+  "vol": "63",
+  "doc": "228",
+  "type": "scan-pin",
+  "was": "n127–128",
+  "reads": "Corrected to n128–n129. Leaf n128 (stamped and pencilled 127) carries the heading and the start of the petition; n129 (128) carries the end of the boundary description. n127 (126) carries the end of the previous entries.",
+  "note": "Leaf-verified, 2026-12-16. Six more leaves sampled across n90–n209 all carry page = n − 1, while the catalogue pins d186–d310 at page = n, so neighbouring C-A 63 pins likely share the same −1 error; NO bulk shift applied (see the citation-layer hold).",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n128",
+  "leaves_read": [
+   "n127",
+   "n128",
+   "n129"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca47-d320-n68",
+  "vol": "47",
+  "doc": "320",
+  "type": "date",
+  "was": "Dated 26 Jan 1827 (confidence: exact).",
+  "reads": "The heading reads 'Sin fha (1827 Enº 26 S. Diego)': the letter (Echeandía al Comte. de S. Franco., 'Lo mismo respecto de 6 artilleros') is undated; Savage files it under 26 January 1827.",
+  "note": "Exact → undated; placed by Savage at 1827-01-26.",
+  "ia": "https://archive.org/details/168036065_81_9_2/page/n68",
+  "leaves_read": [
+   "n68"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca53-d131-n233",
+  "vol": "53",
+  "doc": "131",
+  "type": "date",
+  "was": "Dated 1 Jan 1836 (confidence: exact).",
+  "reads": "The heading reads '1836 (Sin fcha) Monterey / Chico á Koupreanoff': undated; the year 1836 only.",
+  "note": "1836-01-01 exact → 1836, undated (the 1 January was a placeholder).",
+  "ia": "https://archive.org/details/bancarchca_81_15/page/n233",
+  "leaves_read": [
+   "n233"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca53-d148-n262",
+  "vol": "53",
+  "doc": "148",
+  "type": "date",
+  "was": "Dated 1 Jan 1835 (confidence: exact).",
+  "reads": "The heading reads 'Sin fecha ni lugar / Sin direccion á persona algª ni Corporacion': Bandini's 20-article secularization plan carries no date, place or addressee. The next entry on the leaf is dated 1835 Agº 12.",
+  "note": "1835-01-01 exact → undated (placed c. 1835 by its neighbours only).",
+  "ia": "https://archive.org/details/bancarchca_81_15/page/n262",
+  "leaves_read": [
+   "n262"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca27-d16-n12",
+  "vol": "27",
+  "doc": "16",
+  "type": "catalog-correction",
+  "was": "Summary: 'Savage marks it truncated/undated'.",
+  "reads": "The heading reads '1823 Loreto 18 de Setiembre / José Manuel Ruiz al Gobernador de A. Califª (Esta comunicacion esta trunca)': dated, and marked truncated only.",
+  "note": "'truncated/undated' → truncated; the 18 Sep 1823 date stands.",
+  "ia": "https://archive.org/details/168036073_80_9_2/page/n12",
+  "leaves_read": [
+   "n12"
+  ],
+  "logged": "2026-12"
  }
 ]
