@@ -4095,5 +4095,33 @@
    "n12"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca61-d36-n27",
+  "vol": "61",
+  "doc": "36",
+  "type": "date",
+  "was": "Dated 21 Jun 1836 (confidence: exact).",
+  "reads": "The heading reads 'Sin fha (1836 jun. 21) / La Junta Depᵗ al Jefe Politᵒ': the act (the Junta names Manuel Crespo and Juan B. Alvarado to draw up the instructions for the agent near the Supreme Government) is undated; Savage places it under 21 June 1836.",
+  "note": "Exact → undated; placed by Savage at 1836-06-21.",
+  "ia": "https://archive.org/details/bancarchca_82_03/page/n27",
+  "leaves_read": [
+   "n27"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca61-d37-n27",
+  "vol": "61",
+  "doc": "37",
+  "type": "date",
+  "was": "Dated 23 Jun 1836 (confidence: exact).",
+  "reads": "The heading reads 'Sin fha (1836 junio 23) / (La Junta Depᵗ al Jefe Politᵒ)': the act (J. M. Maldonado named secretary of the Junta at 25 pesos) is undated; Savage places it under 23 June 1836.",
+  "note": "Exact → undated; placed by Savage at 1836-06-23.",
+  "ia": "https://archive.org/details/bancarchca_82_03/page/n27",
+  "leaves_read": [
+   "n27"
+  ],
+  "logged": "2026-12"
  }
 ]
