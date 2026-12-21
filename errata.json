@@ -3944,8 +3944,8 @@
   "doc": "1208",
   "type": "reading",
   "was": "Summary speculates the ship is a '[¿Halcyon, americano?]'.",
-  "reads": "The leaf reads 'se cree sea una Fragata rusa de siete cañones' — a RUSSIAN frigate of seven guns (with Russian-contract otter hunters), not the American Halcyon. The ship name in the hand is uncertain.",
-  "note": "Not American; the 'Halcyon/americano' identification is the cataloguer's guess, contradicted by the leaf.",
+  "reads": "The leaf reads 'se cree sea una Fragata rusa de siete cañones' — a RUSSIAN frigate of seven guns (with Russian-contract otter hunters), not the American Halcyon. The ship name in the hand is uncertain. The same leaf also reads 'dársele 25 azotes' for Ildefonso (the summary had 23), dates the otter-canoe entry 'Noviembre 29' (the summary had Nov 24), and has the neophytes report 'dos grandes embarcaciones' (the summary had three).",
+  "note": "Not American; the 'Halcyon/americano' identification is the cataloguer's guess, contradicted by the leaf. Also 23 → 25 lashes, Nov 24 → Nov 29, three → two vessels (leaf re-read 2026-12-21).",
   "ia": "https://archive.org/details/168036074_80_8_2/page/n437",
   "leaves_read": [
    "n437"
@@ -4010,6 +4010,7 @@
  },
  {
   "key": "ca63-d228-n129",
+  "_unbound": "same record as ca63-d228-n128: one record binds one key (its first leaf)",
   "vol": "63",
   "doc": "228",
   "type": "catalog-correction",
@@ -4024,6 +4025,7 @@
  },
  {
   "key": "ca63-d228-pin",
+  "_unbound": "same record as ca63-d228-n128: one record binds one key (its first leaf)",
   "vol": "63",
   "doc": "228",
   "type": "scan-pin",
