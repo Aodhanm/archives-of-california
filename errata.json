@@ -4580,5 +4580,509 @@
    "n331"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d138-n45",
+  "vol": "34",
+  "doc": "138",
+  "type": "date",
+  "was": "Dated 1841-02-01; author field 'Juez de Paz de la Ciudad'; VERBATIM 'Robo de indio'.",
+  "reads": "The heading reads '1841. Febrero 4 - Angeles. Prefecto á Juez de Paz de la Ciudad = Robo de india &.a'.",
+  "note": "1 February → 4 February 1841. The Prefect writes to the Juez de Paz. 'india', not 'indio'.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n45",
+  "leaves_read": [
+   "n45"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca14-d355-n283",
+  "vol": "14",
+  "doc": "355",
+  "type": "date",
+  "was": "Dated 1798-06-15; 'alternate rancho at Altos [possibly Scotts Valley]'; '5 sick recovered after 1 month'.",
+  "reads": "The heading reads '1798 - Junio 12 - Mont.' The place is written 'como el de Atos (debe ser el q.e hoy se llama Antós)', the parenthesis being Savage's own gloss. 'las viruelas no se han propagado, aunque hace un mes q.e llegó la Fragata q.e las trajo; q.e antes p.r el contrario se curaron los 5 q.e venian enfermos'.",
+  "note": "15 June → 12 June 1798. The leaf has Atos, glossed by Savage as Antós; 'Altos' is neither, and the Scotts Valley suggestion was built on it. The month is the time since the frigate arrived.",
+  "ia": "https://archive.org/details/168036075_79_16_2/page/n283",
+  "leaves_read": [
+   "n283",
+   "n284"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca41-d29-n29",
+  "vol": "41",
+  "doc": "29",
+  "type": "reading",
+  "was": "Summary: tonnage on the vessel 'Cadiac' (Kodiak, 172 t, $430).",
+  "reads": "At full scale the line reads 'id de toneladas. B.n A[u/n]der. 172 ton.s 430': an abbreviated brig's name beginning with A. It is not 'Cadiac'.",
+  "note": "The name 'Cadiac' and the Kodiak identification are not supported by the leaf. The true name is uncertain (Auder or Ander). Original pages 184-5.",
+  "ia": "https://archive.org/details/168036069_81_3/page/n29",
+  "leaves_read": [
+   "n29",
+   "n30"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d392-n122",
+  "vol": "34",
+  "doc": "392",
+  "type": "reading",
+  "was": "Summary: 'co-accused Gerónimo, Nepomuceno, et al.'",
+  "reads": "n125 reads 'no conoce á Nepomucena ni al Padre de esta, ni á Fernando, ni á Toribio Rodriguez' and 'Juan, padre de Nepomucena'. Gerónimo is 'el acusado'.",
+  "note": "Nepomucena is a woman, confronted with the accused Gerónimo; the leaf does not call her or her father accused. The brief is pp. 650-52.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n122",
+  "leaves_read": [
+   "n122",
+   "n123",
+   "n124",
+   "n125",
+   "n126"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca23-d746-n278",
+  "vol": "23",
+  "doc": "746",
+  "type": "catalog-correction",
+  "was": "Summary closes 'escort/remount logistics for the governor's northbound journey'; author 'N. (¿Noriega?) [incoming governor, en route]'.",
+  "reads": "The leaf reads 'N. (¿Noriega?) al Comand.te de Sta Bárbara. Sobre auxilios' and nothing about whose journey it is. '(¿Noriega?)' is Savage's own guess at the writer.",
+  "note": "The governor's-journey reading is the cataloguer's inference, not on the leaf.",
+  "ia": "https://archive.org/details/168036074_80_5_2/page/n278",
+  "leaves_read": [
+   "n278"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca29-d224-n177",
+  "vol": "29",
+  "doc": "224",
+  "type": "catalog-correction",
+  "was": "Summary: Carrillo '(investido de legítima autoridad — su reclamo al gobierno del sur)' ... 'clave de la guerra civil Alvarado–Carrillo de 1838'.",
+  "reads": "The leaf reads 'Presindo p.r esta vez de resentim.tos particulares y de la autoridad con q.e legítimam.te estoy investido' (for this once I set aside private resentments and the authority with which I am lawfully invested) and 'solo rola sobre formalidades ó faltas de ceremonia'.",
+  "note": "Carrillo sets his authority aside in this letter; he does not invoke it. The two glosses are the cataloguer's. The quoted phrases are paraphrases.",
+  "ia": "https://archive.org/details/168036073_80_11_3/page/n177",
+  "leaves_read": [
+   "n177",
+   "n178"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca49-d1008-n380",
+  "vol": "49",
+  "doc": "1008",
+  "type": "reading",
+  "was": "Summary: '(2 docs) [re a judge]'; orig. XIII·75–76.",
+  "reads": "Item 1 reads 'De enterado - sobre la providencia difinitiva que dió en el asunto del Cap. José de la Guerra y José Ant. Doming.z p.a lo cual fué facultado en 10 de Mayo ant.r'. p. 75.",
+  "note": "Item 1 concerns the Prefect's ruling in the matter of Capt. José de la Guerra and José Antonio Domínguez. Page 75.",
+  "ia": "https://archive.org/details/168036065_81_11/page/n380",
+  "leaves_read": [
+   "n380"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d1487-n531",
+  "vol": "42",
+  "doc": "1487",
+  "type": "reading",
+  "was": "Summary: the bandit gang led by 'Bramilla'; 'Fernando Ficat (Sta Bárbara)'; 'a monte gambling-house raid'.",
+  "reads": "The leaf reads 'la gavilla de ladrones que capitanea Escamilla' and 'Fernando Tico al Com.te Gral = Quejas contra un sargento de caballería ... dispuso una diversion en su casa, que consistió en un juego de monte de $20 el capital'.",
+  "note": "Escamilla, not Bramilla. Fernando Tico, not Ficat. The game was a private one in Tico's own house. A third entry between the two (Guillermo Cota to Echeandía, 17 Oct 1829, pp. 263-4) is not in the record.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n531",
+  "leaves_read": [
+   "n531"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca13-d273-n216",
+  "vol": "13",
+  "doc": "273",
+  "type": "reading",
+  "was": "Summary: '10½ v. purple ribbon'; 'tobacco/bayetón/a field-tent were consumed feeding the returning Aleuts'.",
+  "reads": "The leaf reads '10 5/6 v. raso liso morado' (plain purple satin) and 'En vestir á los indios rusos y en que coman se ha consumido el arroz, tabaco, Bayeton, Coletillas y tienda de Campaña en forros de sus chaquetas'.",
+  "note": "10 5/6 varas of satin. The goods went on clothing and feeding the men, the tent into jacket linings.",
+  "ia": "https://archive.org/details/168036075_79_15_2/page/n216",
+  "leaves_read": [
+   "n216",
+   "n217"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca31-d237-n144",
+  "vol": "31",
+  "doc": "237",
+  "type": "caution",
+  "was": "Summary names Pico twice as the writer ('Pico's order to the Prefect', 'Pico tied up installing the electoral college').",
+  "reads": "The heading reads '(Sin firma) á José Castro'. The letter is unsigned.",
+  "note": "Attribution to Pico is an inference from content; the leaf gives no author. Two quoted phrases are compressed: the leaf has 'dha introduccion y la de 1,000 familias' and 'los p.rales destinos'.",
+  "ia": "https://archive.org/details/168036073_80_13_2/page/n144",
+  "leaves_read": [
+   "n144"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca1-d14-n22",
+  "vol": "1",
+  "doc": "14",
+  "type": "reading",
+  "was": "Summary: 'carta fundacional de la Expedición Sacra por mar, 14 artículos'; quotes 'los Naturales del Norte no olvidan las ofensas'.",
+  "reads": "The leaf reads 'ó que haga á las indias, cuya ofensa no olvidan jamas los Naturales del Norte de esta Península' (or any offence done to the Indian women, which the natives of the north of this peninsula never forget). The articles are numbered 1 to 14 with the number 7 used twice, marked '(sic)' by Savage.",
+  "note": "The quoted words are a paraphrase; the offence in question is to the women. 'carta fundacional' is the cataloguer's description. Fifteen paragraphs under fourteen numbers.",
+  "ia": "https://archive.org/details/168036075_79_3_2/page/n22",
+  "leaves_read": [
+   "n22",
+   "n23",
+   "n24",
+   "n25",
+   "n26",
+   "n27",
+   "n28",
+   "n29",
+   "n30",
+   "n31"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca48-d127-n68",
+  "vol": "48",
+  "doc": "127",
+  "type": "reading",
+  "was": "Place 'Martínez'; ships printed as 'Okhotsk'[?] and 'Kiakhta'; 'transhipment of cargo at SF on the 1st–2nd'.",
+  "reads": "The leaf reads '1829. En. 23. S. Diego' and 'los buques rusos \"Opska\" y \"Kiata\" y como permitió contra la ley trasbordase carga el 1.o al 2.o en el p.to de S.n Fr.co'.",
+  "note": "Dated at San Diego. The names as written are Opska and Kiata. 'el 1.o al 2.o' reads as from the first ship to the second, not as dates.",
+  "ia": "https://archive.org/details/168036065_81_10/page/n68",
+  "leaves_read": [
+   "n68"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca45-d165-n308",
+  "vol": "45",
+  "doc": "165",
+  "type": "catalog-correction",
+  "was": "Summary presents the roster as the 'full Californio command structure' and lists the 1st Regiment staff and the two Los Angeles squadrons only; orig. p.5–7.",
+  "reads": "Leaf n309, omitted from the summary, carries the 1st Regiment's companies (San Diego, Capt. Andrés Pico; Santa Bárbara, Raymundo Carrillo; San Luis Obispo, José María Villa; Monterey, Antonio María Osio) and a second regiment: Coronel Mariano G. Vallejo, Ten.te Coronel José Castro, companies San Juan Bautista (Francisco Pacheco), San José (Antonio María Pico), San Francisco (Francisco Sanchez) and Sonoma. The leaf gives 'p = 7'.",
+  "note": "The summary covers two of the three leaves. Vallejo's regiment and eight company captains are missing.",
+  "ia": "https://archive.org/details/168036066_81_7/page/n308",
+  "leaves_read": [
+   "n308",
+   "n309",
+   "n310"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca13-d268-n211",
+  "vol": "13",
+  "doc": "268",
+  "type": "reading",
+  "was": "Summary: 'deal to buy ~$25,000[?]'; orig. i.884.",
+  "reads": "The leaf reads 'valor de $25. ó 30,000. pesos en paños, lienzos y otras cosas útiles' and 'p 881'.",
+  "note": "25 or 30 thousand pesos. Page 881.",
+  "ia": "https://archive.org/details/168036075_79_15_2/page/n211",
+  "leaves_read": [
+   "n211",
+   "n212"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca17-d354-n326",
+  "vol": "17",
+  "doc": "354",
+  "type": "scan-pin",
+  "was": "scan n326.",
+  "reads": "The Monterey muster of 1 Dec 1819 (José M.a Estudillo, Comp.a Presidial, pp 524-99) is on n325 (stamp 326, hand 51). n326 (stamp 327) holds the San Diego musters of Francisco María Ruiz.",
+  "note": "Pin n326 → n325. The record's page 326 is the stamp on n325.",
+  "ia": "https://archive.org/details/168035972_79_19_2/page/n325",
+  "leaves_read": [
+   "n325",
+   "n326"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca1-d80-n200",
+  "vol": "1",
+  "doc": "80",
+  "type": "reading",
+  "was": "Summary: 'distribución de caballería'; 'cajones de arado de San Blas'; scan n200.",
+  "reads": "The heading ends 'Distrib.n de avalorios' and n202 reads 'Puede Vm usar de los tres cajones de avalorio que dice le remitió el Comisario de S.n Blas ... sirva al atractivo de los Indios'. n201: Heceta 'afirmando que mayor porcion hubiera entregado, pero que Vm no la quiso; cuya accion no puedo aprobar'.",
+  "note": "Trade beads (avalorios), not cavalry and not ploughs. The Viceroy disapproves Rivera's refusal of Heceta's surplus provisions; the summary omitted it. The entry runs n200-n202, pp 476-8.",
+  "ia": "https://archive.org/details/168036075_79_3_2/page/n200",
+  "leaves_read": [
+   "n200",
+   "n201",
+   "n202"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca26-d1015-n275",
+  "vol": "26",
+  "doc": "1015",
+  "type": "catalog-correction",
+  "was": "Dated 1806-07-08; 'arresto del cabo y dos soldados y del capitán de la fragata'; 'Botiller acogido a la iglesia de San Miguel'; orig. 160–161.",
+  "reads": "The leaf reads 'Julio 15. pp 140-141. Enterado del arresto del cabo y dos soldados por el capitan de la Fragata Anglo-Americana Reisos, en la Ensenada de Todos Santos' and '[Julio] 16. p 141. ... el presidario Botiller se presentó en la Yglesia de San Fern.do'.",
+  "note": "The corporal and two soldiers were seized BY the frigate's captain. The church is San Fernando. The items are 15 and 16 July, pp. 140-141. The ship is written 'Reisos'.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n275",
+  "leaves_read": [
+   "n275"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca14-d167-n177",
+  "vol": "14",
+  "doc": "167",
+  "type": "reading",
+  "was": "Summary quotes the Indians' acts as 'alevosías'.",
+  "reads": "The leaf reads 'los indios cometieron atentados en la Mision de S.ta Cruz de lo q.e resultó herido un cabo y soldado'.",
+  "note": "The word on the leaf is 'atentados'; 'alevosías' is not there.",
+  "ia": "https://archive.org/details/168036075_79_16_2/page/n177",
+  "leaves_read": [
+   "n177"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca2-d30-n29",
+  "vol": "2",
+  "doc": "30",
+  "type": "catalog-correction",
+  "was": "Summary opens 'Sal's first documented act in office'; auction yields '$339.5.5'.",
+  "reads": "The leaf reads 'resultan $339 r.s 5 g.s 9 producto por remate' and 'se los entregue al habilitado Sal'. Nothing on the leaf says this is Sal's first act.",
+  "note": "'first documented act in office' is the cataloguer's claim. Amount $339 5 reales 9 granos.",
+  "ia": "https://archive.org/details/168036075_79_4_2/page/n29",
+  "leaves_read": [
+   "n29"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca18-d400-n454",
+  "vol": "18",
+  "doc": "400",
+  "type": "catalog-correction",
+  "was": "Summary: 'Bradshaw's other vessel the Lascar and a brig's boat'; 'supercargo G. Simpson'; 'the famous 1828 Bradshaw/Franklin smuggling affair (the Franklin later defied San Diego and ran out under fire)'.",
+  "reads": "n454 reads 'su Cap.n Mr John Bradcham, siéndolo de la fragata \"Sachem\" fué notificado', 'el estrangero avecindado en este puerto G. Simson, ha declarado', and 'el trasbordo del bergantin \"Baniam\" á la referida fragata'. The supercargo is mentioned separately and is not named.",
+  "note": "Sachem, not Lascar. A transhipment from the brig Baniam, not a brig's boat. Simson is a resident witness, not the supercargo. The sentence about the later escape under fire is not on the leaves. The entry begins on n453.",
+  "ia": "https://archive.org/details/168035973_79_20/page/n454",
+  "leaves_read": [
+   "n454",
+   "n455"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca14-d376-n290",
+  "vol": "14",
+  "doc": "376",
+  "type": "catalog-correction",
+  "was": "Dated 1798-10 to Francisco de León y Luna: 'Concepción cannot sail (crew sick); Activo to go to San Diego instead'.",
+  "reads": "The leaf reads 'A Juan Matute. Noviembre 1.o (2 Docs) - pp. 705-6 ... Enterado q.e no podrá salir pronto con la Fragata \"Concepcion\" p.r estar enfermo; q.e Berg.n \"Activo\" puede darse á la vela de S.n Diego, pues urje la conduccion de correspondencia al Virey.'",
+  "note": "Addressed to Juan Matute, 1 November 1798. Matute himself is ill. The Activo may sail FROM San Diego with the Viceroy's mail.",
+  "ia": "https://archive.org/details/168036075_79_16_2/page/n290",
+  "leaves_read": [
+   "n290"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca6-d76-n69",
+  "vol": "6",
+  "doc": "76",
+  "type": "reading",
+  "was": "Summary: 'R.O. on the hoja-de-servicios format'.",
+  "reads": "The leaf reads 'Dice que con fecha 22 del presente, dirigió á los ayudantes inspectores de las provincias, la orden siguiente'.",
+  "note": "Nava's own order of 22 August to the adjutant inspectors, not a Royal Order.",
+  "ia": "https://archive.org/details/168036075_79_8/page/n69",
+  "leaves_read": [
+   "n69"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca7-d27-n15",
+  "vol": "7",
+  "doc": "27",
+  "type": "reading",
+  "was": "Summary: Gentile Indian 'el Salvo'[?].",
+  "reads": "The leaf reads 'el Indio gentil Nere ó el Calvo, que conduce la Concepcion'.",
+  "note": "Nere, or el Calvo.",
+  "ia": "https://archive.org/details/168036075_79_9_2/page/n15",
+  "leaves_read": [
+   "n15"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca23-d1517-n515",
+  "vol": "23",
+  "doc": "1517",
+  "type": "reading",
+  "was": "Headline 'VANCOUVER DESERTERS NAMED'; quotes 'Antº, Juan Manuel José y á Robert Espang'.",
+  "reads": "The leaf reads 'se descuenten á Ant.o Juan, Manuel José y á Robert Esping los $421 que se dieron á desertores de Vancouver'.",
+  "note": "The names as written are Antonio Juan, Manuel José and Robert Esping. The leaf says the sum given to Vancouver's deserters is to be deducted from these three; that they are those deserters is a reading, not a statement on the leaf.",
+  "ia": "https://archive.org/details/168036074_80_5_2/page/n515",
+  "leaves_read": [
+   "n515"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca2-d238-n385",
+  "vol": "2",
+  "doc": "238",
+  "type": "date",
+  "was": "Dated 1783-06-05; '(companion to Estrada's d182)'; '⚠ faded n386'.",
+  "reads": "The heading reads '1783. - Junio 3 = Loreto, Baja Cal. Joaquin Cañete á Fages'. n386 is legible: the tithes are farmed to Salvador Castro for three years at $200, of which $135 is paid.",
+  "note": "5 June → 3 June 1783. n386 is not faded.",
+  "ia": "https://archive.org/details/168036075_79_4_2/page/n385",
+  "leaves_read": [
+   "n385",
+   "n386"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca54-d61-n60",
+  "vol": "54",
+  "doc": "61",
+  "type": "catalog-correction",
+  "was": "Summary: 'Cpl. Valdés'; pilot 'Salvador de Menchaca'; 'receipt of letters'; 'no landing of wine barrels'; 'defense of the San Diego fort'; '⭐ Post-Nootka San Diego coastal-defense works'.",
+  "reads": "The leaf reads 'el informe del Cabo Vallejo'; 'la frag.a Aranzazú al mando del piloto Salvador Menendez, con la memoria'; 'Recepcion de estractos de revistas'; '\"algunos barriles de venta\"'; '\"p.a la defensa del puerto de San Diego\"'.",
+  "note": "Corporal Vallejo. Pilot Salvador Menendez. Muster extracts, not letters. Barrels for sale, not wine. Defence of the port. The Post-Nootka label is the cataloguer's.",
+  "ia": "https://archive.org/details/bancarchca_81_16/page/n60",
+  "leaves_read": [
+   "n60",
+   "n61"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca9-d205-n124",
+  "vol": "9",
+  "doc": "205",
+  "type": "catalog-correction",
+  "was": "Summary: 'the four surviving San Borja Indians (one died)'.",
+  "reads": "The leaf reads 'los cuatro Indios (pues uno falleció)' and does not say where they are from.",
+  "note": "'San Borja' is not on n124-n125.",
+  "ia": "https://archive.org/details/bancarchca_79_11/page/n124",
+  "leaves_read": [
+   "n124",
+   "n125"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca54-d176-n290",
+  "vol": "54",
+  "doc": "176",
+  "type": "reading",
+  "was": "Summary: 'Revilla Gigedo approved Goycoechea's tobacco accounts (1789)'; orig. blank.",
+  "reads": "The leaf reads '1789 = Octubre 19 = Mexico. Conde de Revilla Gigedo á P. Fages = Recibió las cuentas de tabacos de Felipe Goycoechea. p. 50'.",
+  "note": "Received, not approved. 19 October 1789, p. 50; Sal's filiación is p. 49.",
+  "ia": "https://archive.org/details/bancarchca_81_16/page/n290",
+  "leaves_read": [
+   "n290"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d1369-n475",
+  "vol": "42",
+  "doc": "1369",
+  "type": "reading",
+  "was": "Summary quotes 'gorierno' with '[sic gorierno for gobierno]'.",
+  "reads": "The leaf reads 'dos conspiradores contra el govierno'.",
+  "note": "The word is 'govierno', an ordinary spelling of the period. There is no slip to mark.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n475",
+  "leaves_read": [
+   "n475"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca40-d68-n65",
+  "vol": "40",
+  "doc": "68",
+  "type": "catalog-correction",
+  "was": "Summary: Washington $193 · Spry[?] $723 · Jackman $448 · Eliza $1112 · Fígaro $533 · Thomas Nowlan $2199 · Rover $812 · Courier $1536 · Olive Branch $510 · McCulloch[?] $813, gross ≈ $9,744; states the ship names were 're-verified on the leaf at n65 (2026-07-16)'.",
+  "reads": "The leaf reads: Feb. 4 goleta \"Washington\" 193 · Junio 19 goleta \"Spy\" 72.3 · Junio 27 fragata \"Sachem\" 448.3 · Ag.to 2 bergantín \"Eliza\" 1112.5½ · Ag.to 13 \"Pizarro\" 523 · Set. 28 fragata \"Thomas Nowlan\" 2199.4 · Oct. 20 goleta \"Rover\" 812.3 · Oct. 28 fragata \"Courier\" 1586.4 · Nov. 22 bergantín \"Olive Branch\" 510 · Dic 9 \"M.a Esther\" 88.3½. 'Total $7446, ménos comision 3% 223, $7223. pp 466 y 471.'",
+  "note": "Spy 72.3 (not Spry 723). Sachem (not Jackman). Pizarro 523 (not Fígaro 533). Courier 1586 (not 1536). María Esther 88 (not McCulloch 813). The leaf's total is $7,446. The earlier re-verification note does not hold.",
+  "ia": "https://archive.org/details/168036070_81_2/page/n65",
+  "leaves_read": [
+   "n65"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca35-d1122-n420",
+  "vol": "35",
+  "doc": "1122",
+  "type": "page-system",
+  "was": "orig. VIII·56; 'the Indian Chapillo'.",
+  "reads": "The leaf carries stamp 421 and handwritten folio 56. The entry reads 'la causó el indio Chepillo ... pp. 411-12'.",
+  "note": "56 is the Savage hand folio; original pages 411-12. Chepillo.",
+  "ia": "https://archive.org/details/168036072_80_17/page/n420",
+  "leaves_read": [
+   "n420"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca11-d449-n382",
+  "vol": "11",
+  "doc": "449",
+  "type": "page-system",
+  "was": "orig. p.378.",
+  "reads": "The leaf carries stamp 381 and handwritten folio 378; the entry ends 'pp. 957-8'. The interpreter is named Marin.",
+  "note": "378 is the Savage hand folio; original pages 957-8.",
+  "ia": "https://archive.org/details/168036075_79_13_2/page/n382",
+  "leaves_read": [
+   "n382"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca25-d443-n134",
+  "vol": "25",
+  "doc": "443",
+  "type": "page-system",
+  "was": "orig. p.—",
+  "reads": "The entry ends 'p. 434'.",
+  "note": "Original page 434.",
+  "ia": "https://archive.org/details/168036074_80_7_2/page/n134",
+  "leaves_read": [
+   "n134"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca41-d157-n132",
+  "vol": "41",
+  "doc": "157",
+  "type": "caution",
+  "was": "Summary ends 'the counterpart to Diaz's own notice of 14 Feb at n126'.",
+  "reads": "The entry on n132-n133 is Guerrero's notice of 10 Feb 1844 only.",
+  "note": "The cross-reference to n126 is the cataloguer's and was not checked at the leaf.",
+  "ia": "https://archive.org/details/168036069_81_3/page/n132",
+  "leaves_read": [
+   "n132",
+   "n133"
+  ],
+  "logged": "2026-12"
  }
 ]
