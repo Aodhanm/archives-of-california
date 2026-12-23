@@ -5641,7 +5641,7 @@
   "type": "reading",
   "was": "Summary: 'Young's Americans join Mission San José's Indian alcalde Francisco Ximénez, who raised a 450-man gentile-auxiliary army'; captain 'Huyumecsepa'; quotes 'solo les daban muchos azotes'.",
   "reads": "n301-n302: the alcalde went first with 450 gentile auxiliaries, was driven off with eleven wounded, then sought the Americans, whose captain 'le dió 11 americanos para que le acompañaran'. n302 names the captain 'Huyumegepa' and reads 'en la Mision no les daban mas que muchas [word unclear] flechas', a passage where the copy seems to drop text.",
-  "note": "The Americans lent 11 men for a second attempt; they were not part of the 450. The quoted 'azotes' is not legible on the scale-2 image; check the leaf before quoting it.",
+  "note": "The Americans lent 11 men for a second attempt; they were not part of the 450. The quoted 'azotes' is not legible on the scale-2 image; check the leaf before quoting it. Scale-1 re-read 2026-12-23: the phrase on n302 reads 'en la Mision no les daban mas que muchas usachas flechas'. The word is not 'azotes'. The summary's quoted 'solo les daban muchos azotes' is not on the leaf, and the leaf does not support reading the captain's answer as a complaint about mission floggings.",
   "ia": "https://archive.org/details/168036073_80_9_2/page/n299",
   "leaves_read": [
    "n299",
@@ -5817,7 +5817,7 @@
   "type": "date",
   "was": "Record gives the founding of Santo Tomás as 26 Apr 1791.",
   "reads": "n125 reads 'Certifica que en el dia 24 de Abril del año 1791 se fundó la mision de S.to Tomas de Aquino en el parage llamado antes de S.n Solano'.",
-  "note": "Read here as 24 April (scale-2 image; the digit is formed like the 4 of '434' above it).",
+  "note": "Read here as 24 April (scale-2 image; the digit is formed like the 4 of '434' above it). Confirmed at scale 1 on 2026-12-23: 'el dia 24 de Abril'.",
   "ia": "https://archive.org/details/168036075_79_8/page/n125",
   "leaves_read": [
    "n125"
@@ -6373,6 +6373,34 @@
   "ia": "https://archive.org/details/bancarchca_82_04/page/n49",
   "leaves_read": [
    "n49"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca17-d62-n43",
+  "vol": "17",
+  "doc": "62",
+  "type": "reading",
+  "was": "Summary: 'idem for San Diego $18,778'.",
+  "reads": "n43 reads at full resolution 'Ydem p.a S. Diego ... 18798'.",
+  "note": "18,798.",
+  "ia": "https://archive.org/details/168035972_79_19_2/page/n43",
+  "leaves_read": [
+   "n43"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca23-d753-n280",
+  "vol": "23",
+  "doc": "753",
+  "type": "reading",
+  "was": "Summary: 'los 68 señalados con un punto recibirán $14—2 1/3 R.s'.",
+  "reads": "n281 reads at full resolution 'recibirán $14 - 2/3 R.s'.",
+  "note": "Two thirds of a real, not two and a third.",
+  "ia": "https://archive.org/details/168036074_80_5_2/page/n281",
+  "leaves_read": [
+   "n281"
   ],
   "logged": "2026-12"
  }
