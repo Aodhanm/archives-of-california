@@ -6201,5 +6201,179 @@
    "n142"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d33-n12",
+  "vol": "34",
+  "doc": "33",
+  "type": "reading",
+  "was": "Record: author 'Srío de Gobno'.",
+  "reads": "n12 (stamp 13) reads '1840 = Agosto 4. = Angeles. Prefecto á Srio. de Gob. Adjunta expediente - p p - 66-67.'",
+  "note": "The Prefect at Los Angeles writes TO the Secretario de Gobierno.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n12",
+  "leaves_read": [
+   "n12"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca14-d55-n66",
+  "vol": "14",
+  "doc": "55",
+  "type": "catalog-correction",
+  "was": "Summary: 'Mission San Juan Bautista earthquake — damage to church and structures, repairs required'; dated ~1801; pinned n66–n67.",
+  "reads": "The entry is at the foot of n65 (stamp 66) and the top of n66, under '1801 - Abril 27 - Loreto. Arrillaga al Virrey de Mex.': 'Abril 28. (3 Docs) - pp. 157-8 - Que no ha tomado mas providencias sobre recomposiciones de daños causados en S.n Juan Baut.a p.r los temblores, q.e mandar ejercer gran vigilancia p.a evitar el incendio de la pólvora almacenada.'",
+  "note": "28 April 1801, pp. 157-8. Arrillaga reports he has taken NO further steps on repairs, only ordered watch against fire in the stored powder. The entry names no church or structure. It begins one leaf before the linked image.",
+  "ia": "https://archive.org/details/168036075_79_16_2/page/n65",
+  "leaves_read": [
+   "n65",
+   "n66",
+   "n67",
+   "n68"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca56-d225-n207",
+  "vol": "56",
+  "doc": "225",
+  "type": "catalog-correction",
+  "was": "Summary: 'assumption of the political & military command of New Mexico'.",
+  "reads": "n207 (stamp 208) reads '1835 = Mayo 23 = Mexico. Albino Perez al Gov.r de alta Calif.a. Que en la fecha prestó juramento y tomó posesion del mando polít.o y milit.r del estado. p. 104-105.'",
+  "note": "The leaf says only 'del estado'. New Mexico is the cataloguer's identification, not the document's wording.",
+  "ia": "https://archive.org/details/bancarchca_81_18/page/n207",
+  "leaves_read": [
+   "n207"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca16-d156-n94",
+  "vol": "16",
+  "doc": "156",
+  "type": "reading",
+  "was": "Summary: 'situado for the year for the company & artisans $24,435'.",
+  "reads": "n94 reads 'Situado de este año para la Comp.a y artesanos $22435'; n95 totals the data at $24108 and the presidio's debt at about $1,67x.",
+  "note": "22,435, not 24,435 (22,435 plus the debt gives the 24,108 total).",
+  "ia": "https://archive.org/details/168035972_79_18_2/page/n94",
+  "leaves_read": [
+   "n94",
+   "n95"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca4-d225-n166",
+  "vol": "4",
+  "doc": "225",
+  "type": "reading",
+  "was": "Summary: 'en 25 marzo the R.P. Pref.to left para México'; 'via aviso ocho[?]'.",
+  "reads": "n166 reads 'A fines del año de 85 marchó el R. P. Presd.te para Mex.o y á su partida ordenó á su sucesor que ocurriera por las certificaciones ... Nuevam.te dí aviso á dho señor ... quien con fha 22 de Marzo del año pasado de 86 me aprobó mi proceder'. Earlier: 'nunca podria yo dar la correspondiente certificac.n sinó es bajo el método prevenido en la provid.a de 20 Set.bre 83'.",
+  "note": "The Father President left at the end of 1785, not on 25 March. Arrillaga would certify the missionaries' stipends only by the method of 20 Sept 1783.",
+  "ia": "https://archive.org/details/168036075_79_6_2/page/n166",
+  "leaves_read": [
+   "n166"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca48-d712-n263",
+  "vol": "48",
+  "doc": "712",
+  "type": "date",
+  "was": "Record dated 1829-12-24, p.896.",
+  "reads": "n263 (stamp 264) reads '1829. Dic. 27. S. D.o. Echeandia - Decreto - Comercio. Concede licencia á la fragata \"Nowlan\" á recibir carga en la rada de S.n Juan Capistrano'. The p. 896 cites belong to the two entries above it.",
+  "note": "27 December 1829, at San Diego.",
+  "ia": "https://archive.org/details/168036065_81_10/page/n263",
+  "leaves_read": [
+   "n263"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca43-d820-n433",
+  "vol": "43",
+  "doc": "820",
+  "type": "catalog-correction",
+  "was": "Record files all three items under Pío Pico, 1845, Los Angeles, and says Pico 'repeals a Micheltorena bando'.",
+  "reads": "n433 reads '1844 = Octubre 23 = Monterrey. Graciano Manjares al Gov.r (Quejas contra J.e M.a de la Torre por que insultó á su mujer). p. 498-501'; '1845 = Marzo 22 = Angeles. Pío Pico. Que queda derogado el bando de 30 de Julio 1844. p. 502-503'; '1845 = Febrero 23 = Angeles. Pío Pico. (Es bando sobre que ya se terminó la guerra civil). p. 504-507.'",
+  "note": "The complaint is Graciano Manjares's, Monterey, 23 October 1844. The leaf does not say whose bando of 30 July 1844 is repealed.",
+  "ia": "https://archive.org/details/168036067_81_5/page/n433",
+  "leaves_read": [
+   "n433"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca36-d76-n101",
+  "vol": "36",
+  "doc": "76",
+  "type": "reading",
+  "was": "Summary lists 'Pío Pico (LA)' among the captains and gives the Nueva Helvecia instructor as 'J. Sutter'.",
+  "reads": "n103 reads '1er Escuad.n de Angeles ... Com.te de Escuad.n Pio Pico ... Cap.n Manuel Doming.z, José M.a Palomares' and 'Nueva Helvetia. Cap.n Augusto Sutter } A. Sutter'. n102 also has Ten.te Coronel José M.a Castañares and captains José M.a Villa and Fran.co Pacheco.",
+  "note": "Pío Pico is squadron commandant, not a captain. Instructor 'A. Sutter'.",
+  "ia": "https://archive.org/details/168036072_80_18/page/n101",
+  "leaves_read": [
+   "n101",
+   "n102",
+   "n103"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca33-d227-n261",
+  "vol": "33",
+  "doc": "227",
+  "type": "reading",
+  "was": "Summary: 'James Cobell pide carta para desempeñar legalmente su empleo de Capitán de la barca nacional Guipuzcoana'.",
+  "reads": "n261 reads '1844 - En.o 31 - Mont. Santiago Urbell, Ingles, al Gob de Cal. Pide carta de naturaleza p.a poder desempeñar legalmente su empleo de Cap.n de la Barca N.al \"Guipuscoana\".'",
+  "note": "The name on the leaf is Santiago Urbell.",
+  "ia": "https://archive.org/details/168036073_80_15/page/n261",
+  "leaves_read": [
+   "n261"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca26-d106-n32",
+  "vol": "26",
+  "doc": "106",
+  "type": "reading",
+  "was": "Summary names the neophytes 'Lino, Cesáreo, Antonino, Julián, Fulgencio'; author '[Solá]'.",
+  "reads": "n32 reads '1816 - Mont. Arrillaga á Ten.te Noriega ... Neofitos de S.ta Cruz, Lino, Quirico, Antonino, Julian y Fulgencio, cómplices en asesinato de P.e Andres Quintana'.",
+  "note": "Quirico, not Cesáreo. Savage's heading names Arrillaga (who had died in 1814); the governor in 1816 was Solá.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n32",
+  "leaves_read": [
+   "n32"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca23-d1059-n386",
+  "vol": "23",
+  "doc": "1059",
+  "type": "reading",
+  "was": "Summary: 'Permiso de casamiento del Comandante Joaquín Sánchez'.",
+  "reads": "n386 reads 'Permiso de casamiento del Condest.e Joaquin Sanchez con Antonia Ortega.'",
+  "note": "Condestable (artillery gunner), not Comandante.",
+  "ia": "https://archive.org/details/168036074_80_5_2/page/n386",
+  "leaves_read": [
+   "n386"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca62-d30-n49",
+  "vol": "62",
+  "doc": "30",
+  "type": "reading",
+  "was": "Summary: 'aperos de telar/talabartería'.",
+  "reads": "n49 reads 'Existe en armamento, aperos de telar, de alfarería y de listonería por valor de $600.'",
+  "note": "Loom, pottery and ribbon-making gear; saddlery is not on the leaf.",
+  "ia": "https://archive.org/details/bancarchca_82_04/page/n49",
+  "leaves_read": [
+   "n49"
+  ],
+  "logged": "2026-12"
  }
 ]
