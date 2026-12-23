@@ -5084,5 +5084,197 @@
    "n133"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca57-d90-n84",
+  "vol": "57",
+  "doc": "90",
+  "type": "catalog-correction",
+  "was": "Summary quotes art. 7 as «que no se introduzca más que un corto número de familias Rusos ó de los E.U. del Norte»; art. 12 as 'the unlicensed American otter «costeo»'; art. 9 'Henry Fitch (Salina de SF)'; art. 4 «queden secularizados los ministros»; '13–14 arts.'; 'fortify the new San Rafael presidio'.",
+  "reads": "Art. 7 (n88) reads 'evitará que en la poblacion no se introduzca mas que un tercio de familias Rusas ó de los Estados Unidos del Norte' (no more than one third). Art. 12 (n90) reads 'Para la caza del Castor que parece hacen los Americanos en aquel territorio sin licencia alguna' (beaver hunting). Art. 9 (n89) reads 'la porcion de terreno que solicita en el parage que forma la parte de N. y N.E. de la gran Bahía de S.n Fran.co'. Art. 4 (n86) reads 'puedan por último quedar secularizadas las misiones'. Art. 7 has 'fomentar la poblacion bajo la proteccion del presidio nuevo que se ha fundado cerca de la Mision de S.n Rafael'. The instruction has 13 articles, pp 272-81.",
+  "note": "'un corto número' and 'costeo' are not on the leaf and are withdrawn. The limit is one third of families. The hunting is of beaver; no otter is named. No salina is named for Fitch. It is the missions that may end secularised. Settlement is to be fostered under the new presidio's protection. Art. 11, on the Russian forces at Bodega, is as quoted.",
+  "ia": "https://archive.org/details/bancarchca_81_19/page/n84",
+  "leaves_read": [
+   "n84",
+   "n85",
+   "n86",
+   "n87",
+   "n88",
+   "n89",
+   "n90",
+   "n91"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d1321-n539",
+  "vol": "34",
+  "doc": "1321",
+  "type": "reading",
+  "was": "Summary: 'the 36-man party set out 3 a.m. 23 May'; quotes 'como 500 reses muertas de hambre y sed'. Carries three '✎✓ full-res' verification marks.",
+  "reads": "n539 reads 'la partida se componia de 80 hombres vecinos' and 'á las 2 de la mañana del 23'. n540 reads 'y como 1500 vestias muertas de hambre y sed'.",
+  "note": "80 men, not 36. 2 a.m., not 3. About 1,500 dead beasts, not 500 cattle. The '20 hombres todos rifleros' and 'ojo de agua de la meza' readings stand.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n539",
+  "leaves_read": [
+   "n539",
+   "n540"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d100-n23",
+  "vol": "63",
+  "doc": "100",
+  "type": "catalog-correction",
+  "was": "scan n23–24. Summary: 'police there will have petition-difficulties without funds/prison'; '$5 per pers'n licence'; 'receipt of $120/mo'; 'appoint a Treasurer ... to be a secretary & keeper of Alcalde's office/guard/prison'.",
+  "reads": "The letter is on n24-n25 (stamps 23-24). 'before leaving Sta Barb.a he regulated the police - there will be no future difficulty in feed.g or keep.g the Alcalde's prisoners. Authoriz.d Alcalde to levy 5$ for tavern licence, & on stores 1$ monthly ... Result was receipt of $120 - on that day - out of which Commissaries' bill of 92$ was p.d ... this will save the town annual expense of $150'. 'Appoint.d a Treasurer under bonds, of the town funds, to be used in paying Secretary & expenses of Alcalde's office, guard for prison & prisoners'.",
+  "note": "Pin n23-24 → n24-n25. There will be NO future difficulty. $5 is the tavern licence, $1 monthly is on stores. $120 was received on that day. The funds pay a secretary; the Treasurer is not the secretary.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n24",
+  "leaves_read": [
+   "n24",
+   "n25"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca53-d106-n194",
+  "vol": "53",
+  "doc": "106",
+  "type": "catalog-correction",
+  "was": "One record, dated 1834-12-07, described as Figueroa's informe reservado.",
+  "reads": "The leaves hold three documents: the end of a letter on Híjar and the mission property, certified by Zamorano, pp 426-7 (n194-n195); '1834 Nov.e 20 Monterey. Figueroa, al Secret.o de Guerra y Marina' on Padrés, pp 428-435 (n195-n197); and '1834 Diciembre 8. Monterey. El Gobernador Figueroa al Ministro de Guerra y Marina. (Reservada.) Informe sobre la conducta del Ayudante Inspector D.n José M.a Padrés', pp 441-5 (n199-n202). Three short entries stand between them (8 and 9 Nov, 18 July).",
+  "note": "The Reservada is dated 8 December. The passage on Híjar's authority belongs to the first document, the two-commissions account to the letter of 20 November. All quoted phrases are on the leaves.",
+  "ia": "https://archive.org/details/bancarchca_81_15/page/n194",
+  "leaves_read": [
+   "n194",
+   "n195",
+   "n196",
+   "n197",
+   "n198",
+   "n199",
+   "n200",
+   "n201",
+   "n202"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca2-d41-n56",
+  "vol": "2",
+  "doc": "41",
+  "type": "reading",
+  "was": "Summary: 'solares of Felipe Rodríguez (D)'; 'Camino real para el mar y Misión de S. Gabriel'.",
+  "reads": "The legend reads 'Solar de Pablo Rodriguez D.' with the note 'sus 4 suertes de tierra', and the road is 'Camino real para el rio y Mision de S. Gabriel'. The plan also marks 'Rio de Porciúncula' and 'Tierras para propios'.",
+  "note": "Pablo Rodríguez, not Felipe. The road runs to the river, not the sea. The plan is undated ('sin lugar ni fecha'); calling it the founding distribution map is the cataloguer's description.",
+  "ia": "https://archive.org/details/168036075_79_4_2/page/n56",
+  "leaves_read": [
+   "n56",
+   "n57"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d284-n182",
+  "vol": "63",
+  "doc": "284",
+  "type": "scan-pin",
+  "was": "scan n182–186.",
+  "reads": "Spence's report of 15 Oct 1849 begins at the foot of n183 (stamp 182) and Urzúa's enclosed letter of 30 Sept runs to n187 (stamp 186). n182 holds the Monterey ayuntamiento's acuerdo of 27 August.",
+  "note": "Pin n182-186 → n183-n187. The leaf reads 'como p.a mantenerlos sujetos' and 'la poblacion de la Cal'; the district seat changed on 22 April 1841.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n183",
+  "leaves_read": [
+   "n183",
+   "n184",
+   "n185",
+   "n186",
+   "n187"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d161-n64",
+  "vol": "63",
+  "doc": "161",
+  "type": "scan-pin",
+  "was": "scan n64–67. Summary: 'won't go to pieces to an unworthy course'.",
+  "reads": "Leavenworth's letter of 29 May 1849 runs n65-n67 (stamps 64-66). It reads 'that he has a name and family to be hurt by yielding to an unworthy course', 'we need a town council', 'pending the notice for the election of a 2.d Alcalde', 'the council now holding over as such'. Savage queries '(Leidesdorff's?)'.",
+  "note": "Pin n64-67 → n65-n67. Four quotation slips corrected. The letter concerns his suspension from office.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n65",
+  "leaves_read": [
+   "n65",
+   "n66",
+   "n67"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca2-d169-n313",
+  "vol": "2",
+  "doc": "169",
+  "type": "reading",
+  "was": "Summary: González relieving command 'w/ Alférez José Velásquez'; 'Rivera y Moncada left under order of ... Cañete'; 'the escolta may NOT execute azotes on a Christian or gentile Indian'; the Padres correct 'prudently'.",
+  "reads": "n313: González is 'destinado á relevar del mando de las escoltas ... al Alferez ... D. José Velasquez'. n320: the commander, 'interin no se restituya al Pres.o su Capitan D. Fernando de Rivera y Moncada, estará á la inmediata órden del Ten.te de Gob.or y Comand.te de Loreto D.n Joaquin Cañete'. n322: 'Se prohibe ejecutar castigo de azotes á indio cristiano ó gentil en la guardia de las escoltas, no precediendo órden sup.r para ello; pues cuando los R.s P.s tengan que corregir á alguno de sus hijos, pueden hacerlo privadamente ... Mision de S. Gabriel 10 de Agosto de 1781'.",
+  "note": "González relieves Velásquez. The frontier commander is under Cañete until Rivera returns. The flogging ban applies in the escolta guardhouse and only absent a superior order; the Padres may correct privately. The instruction is dated 10 August; 15 August is the copy sent to Loreto.",
+  "ia": "https://archive.org/details/168036075_79_4_2/page/n313",
+  "leaves_read": [
+   "n313",
+   "n314",
+   "n315",
+   "n318",
+   "n319",
+   "n320",
+   "n322"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca60-d16-n80",
+  "vol": "60",
+  "doc": "16",
+  "type": "reading",
+  "was": "Summary: 'el parage nombrado Las Bosas'; 'José Arce's Sitio de los Pilarcitos'.",
+  "reads": "n80 reads 'el parage nombrado Las Posas'; n82 reads 'el uno del C. José Arceo sobre el Sitio de los Pilarcitos'.",
+  "note": "Las Posas. José Arceo.",
+  "ia": "https://archive.org/details/bancarchca_82_02/page/n80",
+  "leaves_read": [
+   "n80",
+   "n81",
+   "n82",
+   "n83"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca2-d68-n117",
+  "vol": "2",
+  "doc": "68",
+  "type": "reading",
+  "was": "Summary: 'his 165p alcance, his caballerías to the mission'.",
+  "reads": "Art. 17 (n122-n123) reads 'tiene á su favor el alcance de 162 p.s y pico, vencidos hasta fines del año de 73; que ha mandado remitir á esta mision las caballerías de dho difunto para suplir la falta q.e de ellas tienen los soldados del presidio de Sonora, que pronto saldrán á la Exp.n del Colorado'. Arts. 21-22 (n124) add 'impidan la entrada á los puertos de buques ingleses'.",
+  "note": "162 pesos and a fraction. The horses went to remount the Sonora soldiers bound for the Colorado. The order against English ships was not in the summary.",
+  "ia": "https://archive.org/details/168036075_79_4_2/page/n117",
+  "leaves_read": [
+   "n117",
+   "n122",
+   "n123",
+   "n124",
+   "n125"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca19-d90-n78",
+  "vol": "19",
+  "doc": "90",
+  "type": "reading",
+  "was": "Summary: artillerymen 'Maldonado & [Pedro/Lucas] Soto'.",
+  "reads": "n79 and n80 name the two artillerymen as Maldonado and Eusebio Soto, the same man who then testifies.",
+  "note": "Eusebio Soto.",
+  "ia": "https://archive.org/details/168035972_80_1_2/page/n79",
+  "leaves_read": [
+   "n79",
+   "n80"
+  ],
+  "logged": "2026-12"
  }
 ]
