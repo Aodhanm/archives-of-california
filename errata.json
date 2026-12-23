@@ -2484,34 +2484,34 @@
   "ia": "https://archive.org/details/bancarchca_82_03/page/n61"
  },
  {
-  "key": "ca63-d127-n49",
+  "key": "ca63-d127-n50",
   "vol": "63",
   "doc": "127",
   "type": "catalog-correction",
   "was": "date_text: '1849-09-05[?]'; scan: 'n49'",
   "reads": "Leaves read: bancarchca_82_05 n49 and n50. SCAN_PIN WRONG: n49 (stamp 48 / ink 48) does not carry Burnett at all — it holds the Sacramento-district election resolutions and then '1849 ......... Benicia. Dist. of Sonoma. / Cha.s P. Wilkins, Prefect of Dist. of Sonoma to Gov. Riley'. The Burnett letter is on the NEXT leaf, n50 (stamp 49 / ink 49); the recorded savage_page '49' is therefore right while the scan pin is one leaf short. DATE WRONG: the heading on n50 reads '+ 1849 Aug.t 9  S.n Fran.co' — August 9, not September 5 (I enlarged the heading to check; the month is unambiguously 'Aug.t' and the day glyph matches the 9 of '1849' in the same line). ORIG_PAGE correctly '—': these unbound papers carry no original-tomo citation. SUMMARY: two clauses are exact ('Accepts the unsought by him office of Judge of the Sup.r Court, to which people of S.n Fran.co & San José have elected him' … 'meet the other Judges at Monterey'), but the middle clause is a misreading: the leaf reads 'Will, as soon as his family are sufficiently recov.d to leave them, meet the other Judges at Monterey' — i.e. as soon as his family have RECOVERED, not 'his family are insufficiently near P.O. to leave them'. OMISSIONS: the other entry on n50 ('1849 Oct. 25 Stockton / Tho.s B. Van Buren, Prosecut.g Attorney - Dist. of S.n Joaq.n to H. W. Halleck, Sec. of State') is covered by ca63 doc 128 (also pinned one leaf short).",
-  "note": "Blind n=200 audit of 2026-09-16 (sample committed by hash faf1faad… before grading; wrong on: date, scan_pin). Folded into the register 2026-09-20; record left as published, correction register-only.",
+  "note": "Blind n=200 audit of 2026-09-16 (sample committed by hash faf1faad… before grading; wrong on: date, scan_pin). Folded into the register 2026-09-20; record left as published, correction register-only. Leaf pin moved to n50 on 2026-12-23 (C-A 63 re-pin, d95–d133); the date correction above still stands.",
   "added": "2026-09-20",
   "leaves_read": [
    49,
    50
   ],
-  "ia": "https://archive.org/details/bancarchca_82_05/page/n49"
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n50"
  },
  {
-  "key": "ca63-d129-n50",
+  "key": "ca63-d129-n51",
   "vol": "63",
   "doc": "129",
   "type": "catalog-correction",
   "was": "scan: 'n50'",
   "reads": "Leaves read: bancarchca_82_05 n50 and n51. SCAN_PIN WRONG: n50 (stamp 49) carries the Burnett ACCEPTANCE and the Van Buren/Stockton letter; the resignation is on n51 (stamp 50 / ink 50), which matches the recorded savage_page '50'. On n51 the entry reads verbatim: '+ 1849 Oct. 18  San José / Peter H. Burnett - to Gov.r Riley / Resigns his position of Judge & Presid.t of the Sup.r Trib.l of Cal.' — author, recipient, place, date and summary all confirmed; the parenthetical about his November 1849 election as governor is flagged context, not a claim about the leaf. ORIG_PAGE correctly '—' (unbound papers, no original-tomo citation). OMISSIONS: the leaf's other entry ('+ 1849 Nov. 7. Kelemus Riv.r (Willow Bar) / P. M. Foley, Alcalde - On Gulches & their distrib.n for mining') is ca63 doc 130.",
-  "note": "Blind n=200 audit of 2026-09-16 (sample committed by hash faf1faad… before grading; wrong on: scan_pin). Folded into the register 2026-09-20; record left as published, correction register-only.",
+  "note": "Blind n=200 audit of 2026-09-16 (sample committed by hash faf1faad… before grading; wrong on: scan_pin). Folded into the register 2026-09-20; record left as published, correction register-only. Leaf pin moved to n51 on 2026-12-23 (C-A 63 re-pin, d95–d133).",
   "added": "2026-09-20",
   "leaves_read": [
    50,
    51
   ],
-  "ia": "https://archive.org/details/bancarchca_82_05/page/n50"
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n51"
  },
  {
   "key": "ca63-d419-n291",
@@ -4443,13 +4443,13 @@
   "logged": "2026-12"
  },
  {
-  "key": "ca63-d295-n196",
+  "key": "ca63-d295-n197",
   "vol": "63",
   "doc": "295",
   "type": "scan-pin",
   "was": "scan n196.",
   "reads": "The heading '1847 - Dic.e 2 - Angeles. José Salazar, Juez 1.o' is at the foot of n197 (stamp 196). n196 (stamp 195) holds E. Ardisson to Gov. Mason, 28 July 1848.",
-  "note": "Pin n196 → n197. The leaf gives the day, 2 December.",
+  "note": "Pin n196 → n197. The leaf gives the day, 2 December. Already applied: the C-A 63 d186–d310 re-pin of 2026-12-21 (e17456386) moved this record to n197 before this erratum was published; the key is re-keyed to match.",
   "ia": "https://archive.org/details/bancarchca_82_05/page/n197",
   "leaves_read": [
    "n196",
@@ -4798,13 +4798,13 @@
   "logged": "2026-12"
  },
  {
-  "key": "ca17-d354-n326",
+  "key": "ca17-d354-n325",
   "vol": "17",
   "doc": "354",
   "type": "scan-pin",
   "was": "scan n326.",
   "reads": "The Monterey muster of 1 Dec 1819 (José M.a Estudillo, Comp.a Presidial, pp 524-99) is on n325 (stamp 326, hand 51). n326 (stamp 327) holds the San Diego musters of Francisco María Ruiz.",
-  "note": "Pin n326 → n325. The record's page 326 is the stamp on n325.",
+  "note": "Pin n326 → n325. The record's page 326 is the stamp on n325. Applied 2026-12-23: pin moved to n325 with the rest of d349–d356.",
   "ia": "https://archive.org/details/168035972_79_19_2/page/n325",
   "leaves_read": [
    "n325",
@@ -5122,13 +5122,13 @@
   "logged": "2026-12"
  },
  {
-  "key": "ca63-d100-n23",
+  "key": "ca63-d100-n24",
   "vol": "63",
   "doc": "100",
   "type": "catalog-correction",
   "was": "scan n23–24. Summary: 'police there will have petition-difficulties without funds/prison'; '$5 per pers'n licence'; 'receipt of $120/mo'; 'appoint a Treasurer ... to be a secretary & keeper of Alcalde's office/guard/prison'.",
   "reads": "The letter is on n24-n25 (stamps 23-24). 'before leaving Sta Barb.a he regulated the police - there will be no future difficulty in feed.g or keep.g the Alcalde's prisoners. Authoriz.d Alcalde to levy 5$ for tavern licence, & on stores 1$ monthly ... Result was receipt of $120 - on that day - out of which Commissaries' bill of 92$ was p.d ... this will save the town annual expense of $150'. 'Appoint.d a Treasurer under bonds, of the town funds, to be used in paying Secretary & expenses of Alcalde's office, guard for prison & prisoners'.",
-  "note": "Pin n23-24 → n24-n25. There will be NO future difficulty. $5 is the tavern licence, $1 monthly is on stores. $120 was received on that day. The funds pay a secretary; the Treasurer is not the secretary.",
+  "note": "Pin n23-24 → n24-n25. There will be NO future difficulty. $5 is the tavern licence, $1 monthly is on stores. $120 was received on that day. The funds pay a secretary; the Treasurer is not the secretary. Leaf pin moved to n24–25 on 2026-12-23 (C-A 63 re-pin, d95–d133).",
   "ia": "https://archive.org/details/bancarchca_82_05/page/n24",
   "leaves_read": [
    "n24",
@@ -5174,13 +5174,13 @@
   "logged": "2026-12"
  },
  {
-  "key": "ca63-d284-n182",
+  "key": "ca63-d284-n183",
   "vol": "63",
   "doc": "284",
   "type": "scan-pin",
   "was": "scan n182–186.",
   "reads": "Spence's report of 15 Oct 1849 begins at the foot of n183 (stamp 182) and Urzúa's enclosed letter of 30 Sept runs to n187 (stamp 186). n182 holds the Monterey ayuntamiento's acuerdo of 27 August.",
-  "note": "Pin n182-186 → n183-n187. The leaf reads 'como p.a mantenerlos sujetos' and 'la poblacion de la Cal'; the district seat changed on 22 April 1841.",
+  "note": "Pin n182-186 → n183-n187. The leaf reads 'como p.a mantenerlos sujetos' and 'la poblacion de la Cal'; the district seat changed on 22 April 1841. Already applied: the C-A 63 d186–d310 re-pin of 2026-12-21 (e17456386) moved this record to n183–187 before this erratum was published; the key is re-keyed to match.",
   "ia": "https://archive.org/details/bancarchca_82_05/page/n183",
   "leaves_read": [
    "n183",
@@ -5274,6 +5274,80 @@
   "leaves_read": [
    "n79",
    "n80"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d113-n42",
+  "vol": "63",
+  "doc": "113",
+  "type": "page-system",
+  "was": "Sav p. 40.",
+  "reads": "Hyde's private letter of 9 March 1848 ('1848 March 9 S.n Fran.co / Alcalde Hyde - to Gov.r Mason - private letter - defends his official conduct & promises his resignation') begins at the top of n42, which carries stamp 41 and pencil 41, and runs on to n43 (stamp 42). Leaf n41 (stamp 40) holds the end of the Jones and Leidesdorff charges (d112).",
+  "note": "Savage page 41, not 40. Leaf pin moved n41–42 → n42–43 on 2026-12-23. The page field itself is left for the citation-layer work.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n42",
+  "leaves_read": [
+   "n41",
+   "n42",
+   "n43"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d111-n37",
+  "vol": "63",
+  "doc": "111",
+  "type": "caution",
+  "was": "Dated 18 Apr 1848, Monterey; author field 'america, legal, defense'; summary on a Hyde letter about intrigues and a petition for his removal (Parker, Townsend, Folsom).",
+  "reads": "The entry at this record's date, page and pin is a different document: n38 (stamp 37) reads '1848 Ap.l 18 Mont. / Col. R. B. Mason, Gov.r - Establishes Court for the trial of three men for uttering counterfeit money' (Stephen C. Foster and Abel Stearns named judges of a special court at Los Angeles for the trial of Ruel Barras, C. C. Canfield, Samuel Myers and others of the Mormon Volunteers), running to n40 ('Canfield's trial record occupies 4 pages - Barras' 37 - & Myers' 4'). The Hyde letter in the summary is not on n37–n40, and no other C-A 63 record carries it. The author cell holds tags, a sign that the row's cells are shifted.",
+  "note": "Summary does not describe the document at this place. Do not cite it from this record until the row is rebuilt from the leaf. Leaf pin left unchanged pending that.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n38",
+  "leaves_read": [
+   "n37",
+   "n38",
+   "n40"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d120-n46",
+  "vol": "63",
+  "doc": "120",
+  "type": "date",
+  "was": "Dated 1848-01-29.",
+  "reads": "The heading on n46 (stamp 45) reads '1848 June 29. San Buenav.a / Isaac Callahan, Sub Alcalde'.",
+  "note": "29 January → 29 June 1848. Reading first made by the leaf-pin sweep of 2026-12-22 and confirmed here.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n46",
+  "leaves_read": [
+   "n46"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d109-n37",
+  "vol": "63",
+  "doc": "109",
+  "type": "date",
+  "was": "Dated 1848-09-23.",
+  "reads": "The heading on n37 (stamp 36) reads '1848 Sept. 22 S.n Fran.co / Alcalde Leavenworth - to Gov.r Mason - Charges against the late Alcalde George Hyde, C. L. Ross &c'.",
+  "note": "23 → 22 September 1848.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n37",
+  "leaves_read": [
+   "n37"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca17-d353-n324",
+  "vol": "17",
+  "doc": "353",
+  "type": "date",
+  "was": "Dated 1819-10-17.",
+  "reads": "The heading on n324 (stamp 325) reads '1819. Set. 17. Rancho de R.l Hac.da / Gob.r Sola - al Ten.te Estudillo, Comand.te de Monterey. Sobre ida del Cap.n Guerra en comision á Méx. - Habilit.n gen.l'.",
+  "note": "17 October → 17 September 1819.",
+  "ia": "https://archive.org/details/168035972_79_19_2/page/n324",
+  "leaves_read": [
+   "n324"
   ],
   "logged": "2026-12"
  }
