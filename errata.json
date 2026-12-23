@@ -5894,5 +5894,312 @@
    "n80"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca27-d62-n62",
+  "vol": "27",
+  "doc": "62",
+  "type": "reading",
+  "was": "Summary: 'Praises Lt. Col. Ruiz's expedition diary ... Christian Indians distinguished, Gentiles exempted from public-works labor'; dated 1826-02-22.",
+  "reads": "n62 is headed '1826 Febrero 28 S. Diego. José M.a Echeandía al Comand.te de Monterey. Sobre el diario de la Espedicion del Sarg.to Dolores Pico, y sentencia de Indios delincuentes'. n63 reads 'Destinando á los Indios Cristianos á un año, y á los Gentiles á 6 meses de obras públicas. p.p 234 235.'",
+  "note": "REVERSED: both groups are sentenced to public works, the Christian Indians to a year and the Gentiles to six months. The expedition is Sergeant Dolores Pico's, not Ruiz's. 28 February.",
+  "ia": "https://archive.org/details/168036073_80_9_2/page/n62",
+  "leaves_read": [
+   "n62",
+   "n63"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d80-n29",
+  "vol": "34",
+  "doc": "80",
+  "type": "reading",
+  "was": "Record: author 'Comte Militar de Sta Bárbara'.",
+  "reads": "n29 (stamp 30) reads '1840 = Octubre 22. = Angeles. Prefecto á Comandante Militar de S.ta Barbara. Acusa recibo de oficio.'",
+  "note": "The Prefect at Los Angeles writes TO the military commandant of Santa Bárbara.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n29",
+  "leaves_read": [
+   "n29"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca20-d309-n255",
+  "vol": "20",
+  "doc": "309",
+  "type": "reading",
+  "was": "Summary: 'crediting Msn San Fernando ... monto $521'.",
+  "reads": "n255 reads 'acreditar á Mision S.n F.co Solano, los efectos (animales, víveres &a) que esta ministró á aquella - cuyo cuenta dejó de firmar el Vice-director de la colonia Ten.te Coronel José M.a Padrés ... su importe $421'.",
+  "note": "Mission San Francisco Solano, not San Fernando. $421. Padrés had failed to sign the account.",
+  "ia": "https://archive.org/details/168035972_80_2_2/page/n255",
+  "leaves_read": [
+   "n255"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca26-d4-n2",
+  "vol": "26",
+  "doc": "4",
+  "type": "date",
+  "was": "Record dated 1800; '2 recetas re quejas del Padre Marcos Amestoy'; 'earliest documented American presence in the interior'.",
+  "reads": "n2 (stamp 3) is headed '1809 - S.n Ant.o. Arrillaga á Com.te de S.ta Bárbara' and reads 'Set.e 27 - Traslacion de 2 neófitas p.r quejas de P.e Marcos Amestoy' and 'Oct.e 25 (Soledad) (3 Docs) - Arresto de 3 americanos en Mision de S.n Gabriel'.",
+  "note": "1809, not 1800. The transfer of two neophyte women, not 'recetas'. The 'earliest documented' claim is the cataloguer's and rested on the wrong year.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n2",
+  "leaves_read": [
+   "n2"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca62-d313-n328",
+  "vol": "62",
+  "doc": "313",
+  "type": "reading",
+  "was": "Summary: sentence '4 years' public-works labor' on '5 Jun 1829'; weapon 'a chicote'; fiscal 'Alf. Vicente Rocha'; Fidel '~20'; witness 'Ana María'; dated 1828.",
+  "reads": "n328 is headed '1829 - San Diego. Proceso contra José Fidel (indio) ... Juez Fiscal, Vic.te Rico' and names 'el Sarg.to Vic.te Rico'; n329 reads 'las espuelas q.e llevaba con lo que la hirió' and 'de 30 años de edad'; n330 reads 'sentenció esta causa en 10 de Set.e de 1829, condenando al reo Fidel á 2 años de servicio en las obras publicas ... pp. 495-573'.",
+  "note": "Two years, sentenced 10 September 1829. He struck her with spurs. Sergeant Vicente Rico. Aged 30. The second witness is the victim's mother, unnamed.",
+  "ia": "https://archive.org/details/bancarchca_82_04/page/n328",
+  "leaves_read": [
+   "n328",
+   "n329",
+   "n330"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca18-d20-n76",
+  "vol": "18",
+  "doc": "20",
+  "type": "reading",
+  "was": "Summary: 'Cosme, Felipe, Emiliano, Sempero prosecuted for killing Hermón Esteban & Fidel'.",
+  "reads": "n76 reads 'procesar á los indios Adriano, Felipe, Emiliano y Junípero ... por haber matado á Fermin, Estevan y Fidel la noche del 2 de Mayo' and 'Felipe de Venecia, sufra 10 años de presidio con grillete al pié'.",
+  "note": "Accused: Adriano, Felipe, Emiliano, Junípero. Three victims: Fermín, Estevan and Fidel. Escribano Berreyesa.",
+  "ia": "https://archive.org/details/168035973_79_20/page/n76",
+  "leaves_read": [
+   "n76",
+   "n77"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d384-n119",
+  "vol": "34",
+  "doc": "384",
+  "type": "reading",
+  "was": "Summary lists 'the wife of Hilario García; Felipa Ontiveros' as two women.",
+  "reads": "n119-n120 read 'haber desaparecido la muger de Hilario Garcia, Felipa Ontiveros, á causa de la mala vida que le da su marido'.",
+  "note": "One woman: Felipa Ontiveros is Hilario García's wife.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n119",
+  "leaves_read": [
+   "n119",
+   "n120"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca16-d34-n21",
+  "vol": "16",
+  "doc": "34",
+  "type": "catalog-correction",
+  "was": "Summary says the abstract 'reads mason' for Botello and corrects it; names 'Manuel Martínez' and 'Mariano Tobar Méndez'; warns of discrepancies with C-A 7.",
+  "reads": "n21 reads 'Sastre D.n Joaq.n Botello = Lleva á Nueva Cal. 7 personas de familia ... Listonero Man.l Muñoz ... Locero y Alfarero Mariano Tapia'; n22 reads 'Tejedor de lo ancho Mariano Josef Mendoza'.",
+  "note": "The leaf says 'Sastre' (tailor); there is no mason here to correct. Manuel Muñoz and Mariano Josef Mendoza, as in C-A 7. A fourth artisan, the potter Mariano Tapia, is on the leaf.",
+  "ia": "https://archive.org/details/168035972_79_18_2/page/n21",
+  "leaves_read": [
+   "n21",
+   "n22"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca41-d14-n18",
+  "vol": "41",
+  "doc": "14",
+  "type": "reading",
+  "was": "Summary: Buldacoff $2,143.5; Kutusoff $4,423.2; Coronel Young $4,207.3.",
+  "reads": "n18 reads 'Berg.n \"Buldacoff\" - en 5 Set. 1820 ... $2148.5'; n19 reads 'Frag.a \"Kutusoff\" - 10 Set. 1821 ... $4121.2' and 'Berg.n \"Coronel Young\". 31 En.o 1822 ... 4807.3', total $17,989.",
+  "note": "2,148.5; 4,121.2; 4,807.3. These sum with the other lines to the stated 17,989.",
+  "ia": "https://archive.org/details/168036069_81_3/page/n18",
+  "leaves_read": [
+   "n18",
+   "n19"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca55-d45-n30",
+  "vol": "55",
+  "doc": "45",
+  "type": "reading",
+  "was": "Record dated 1820-12-26; 'Oidor Isidro Sáinz'; 'José Ignacio Camacho[?]'; salaries 'Jul 1811–Jul 1814'.",
+  "reads": "n30 is headed '1821 - En.o 25 - Mont.' and reads 'al cargo del Oidor Isidro Yañez de la Aud.a N.al ... Coronel José Ign.o Ormaechea, Hab.o Gral. Int.o de la Prov.a no ha reintegrado los sueldos de Arrillaga, recibidos desde En.o 811, hasta Julio 814'.",
+  "note": "25 January 1821. Oidor Isidro Yáñez. José Ignacio Ormaechea. From January 1811.",
+  "ia": "https://archive.org/details/bancarchca_81_17/page/n30",
+  "leaves_read": [
+   "n30",
+   "n31"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca49-d561-n218",
+  "vol": "49",
+  "doc": "561",
+  "type": "reading",
+  "was": "Summary: 'approves Antonio [María] Osio as proprietary judge of the SB partido'.",
+  "reads": "n218 reads 'Aprueba el nombramiento de Ant.o Olivera para Juez propiet.o del Partido de S.ta Bárbara y de Rafael Valdez p.a suplente'.",
+  "note": "Antonio Olivera, not Osio.",
+  "ia": "https://archive.org/details/168036065_81_11/page/n218",
+  "leaves_read": [
+   "n218"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca25-d849-n485",
+  "vol": "25",
+  "doc": "849",
+  "type": "catalog-correction",
+  "was": "Summary: '1819 — accounts, plague reports'; author 'Arrillaga/Solá'.",
+  "reads": "n485 (stamp 481) holds four unsigned entries of 6 May and 5 June 1819: to Patricio Humana ('Le manda una carta', p. 318), to José Ignacio Ormaechea ('Que manda sus cuentas de habilitacion', p. 319), to José Argüello ('Se alegra esté bien', p. 320), to Gervasio Argüello ('Queda impuesto de las diligencias que hace para socorrer la provincia', p. 321-322).",
+  "note": "No plague report is on the leaf. The entries are unsigned ('Sin firma'); Arrillaga died in 1814.",
+  "ia": "https://archive.org/details/168036074_80_7_2/page/n485",
+  "leaves_read": [
+   "n485"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca23-d779-n290",
+  "vol": "23",
+  "doc": "779",
+  "type": "reading",
+  "was": "Summary: 'Goods to be conducted by Bernardo Silva, incl. 2 barrels of wine.'",
+  "reads": "n290 reads 'Que queda enterado que Dolores Pico vá Bernalda Silva y que aquel conduce dos barriles de vino ademas. p. 15.'",
+  "note": "It is Dolores Pico who travels and carries the two barrels of wine. The name is written 'Bernalda Silva'.",
+  "ia": "https://archive.org/details/168036074_80_5_2/page/n290",
+  "leaves_read": [
+   "n290"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca24-d265-n184",
+  "vol": "24",
+  "doc": "265",
+  "type": "date",
+  "was": "Summary dates the letter to Pedro Amador '(20 Aug)' and mentions 'the SF battery storehouse'.",
+  "reads": "n184 reads '1797 Monterey 26 de Agosto. Borica á Pedro Amador. Queda impuesto de haberse concluido el almacen y casas de la tropa'.",
+  "note": "26 August. The storehouse and troop houses; no battery is mentioned.",
+  "ia": "https://archive.org/details/168036074_80_6_2/page/n184",
+  "leaves_read": [
+   "n184"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca20-d182-n128",
+  "vol": "20",
+  "doc": "182",
+  "type": "date",
+  "was": "Record dated 1834-05-01, 'May ajuste', p.800.",
+  "reads": "n128 reads '1834 - Dbre 1.o - S. Luis Rey. Pablo de la Portilla. Ajuste mensal del Escuadron de Maz.n ... p 810.'",
+  "note": "1 December 1834; page 810.",
+  "ia": "https://archive.org/details/168035972_80_2_2/page/n128",
+  "leaves_read": [
+   "n128"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca24-d226-n142",
+  "vol": "24",
+  "doc": "226",
+  "type": "reading",
+  "was": "Summary: 'Borica sends 5 otter skins to Mariscal Pedro de Nava'.",
+  "reads": "n142 reads 'Que le remita por conducto de Matías de Lanza las 10 pieles de Nutria al Mariscal de Campo Pedro de Nava.'",
+  "note": "Ten skins; Borica asks Grajera to send them.",
+  "ia": "https://archive.org/details/168036074_80_6_2/page/n142",
+  "leaves_read": [
+   "n142"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca49-d329-n111",
+  "vol": "49",
+  "doc": "329",
+  "type": "reading",
+  "was": "Summary: 'Cañada de Zacate'.",
+  "reads": "n111 reads 'Le niega el parage \"Cañada de Tecate\". p. 258.'",
+  "note": "Cañada de Tecate.",
+  "ia": "https://archive.org/details/168036065_81_11/page/n111",
+  "leaves_read": [
+   "n111"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca43-d770-n388",
+  "vol": "43",
+  "doc": "770",
+  "type": "reading",
+  "was": "Summary: 'the imprisoned Garibay is cited to make her exposición'; 'an informe praising her conduct'; 'the troop needs an artillero & cook'.",
+  "reads": "n388 reads 'Que cite el regidor encargado de vigilar á la presa Gertrudis Garibay, para que haga su exposicion'; 'Que informe sobre la conducta de Gertrudis Garibay para obrar con acierto en el proceso'; 'necesita un tortillero y un cocinero para la tropa'.",
+  "note": "The regidor who guards her is the one cited. A report on her conduct is requested, not praise given. A tortilla-maker, not an artilleryman.",
+  "ia": "https://archive.org/details/168036067_81_5/page/n388",
+  "leaves_read": [
+   "n388"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca14-d365-n286",
+  "vol": "14",
+  "doc": "365",
+  "type": "page-system",
+  "was": "Leaf pin n286.",
+  "reads": "The entry 'A Fran.co de Leon y Luna. Set.e 28. No tener quejas de su manejo en los años de 97-8 como quiso hacerselo creer Juan Matute ... pp. 699. 700' is on n287 (stamp 285). n286 (stamp 284) holds entries of July and August 1798.",
+  "note": "The document is one leaf on from the linked image.",
+  "ia": "https://archive.org/details/168036075_79_16_2/page/n286",
+  "leaves_read": [
+   "n286",
+   "n287"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d635-n229",
+  "vol": "42",
+  "doc": "635",
+  "type": "page-system",
+  "was": "Leaf pin n229.",
+  "reads": "The 'Diciembre 11. pp. 1083-84' entry is on n228 (stamp 229, hand 178): '... del acontecimiento del 28 y 29 del pp.do q. hubo en esa ciudad'. n229 (stamp 230) holds an entry of 7 August.",
+  "note": "The document is one leaf before the linked image. The event was in the addressee's city ('esa ciudad').",
+  "ia": "https://archive.org/details/168036068_81_4/page/n228",
+  "leaves_read": [
+   "n228",
+   "n229"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca8-d189-n141",
+  "vol": "8",
+  "doc": "189",
+  "type": "caution",
+  "was": "Dated 1796-05-12, orig p.448–450, pinned n141–n142: 'Responds to Borica reports; approves various measures'.",
+  "reads": "n141-n142 (stamps 145-146) hold Branciforte to the Governor of 1, 2 and 8 March 1796 (pp. 486, 487, 488) and the close of a report at pp. 481-485. n137-n138 hold entries of 29 Feb and 21 March (pp. 478, 480). No entry of 12 May and no pp. 448-450 appears on any of these leaves.",
+  "note": "This record's date and page do not match anything on its leaves. Do not cite it until the entry is located.",
+  "ia": "https://archive.org/details/168036075_79_10/page/n137",
+  "leaves_read": [
+   "n137",
+   "n138",
+   "n141",
+   "n142"
+  ],
+  "logged": "2026-12"
  }
 ]
