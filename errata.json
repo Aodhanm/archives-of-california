@@ -5693,5 +5693,206 @@
    "n116"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d577-n220",
+  "vol": "34",
+  "doc": "577",
+  "type": "reading",
+  "was": "Summary: 'collect firearms from those who did not join the asonada of 7 Apr 1836 ... paid from the cabildo fund'.",
+  "reads": "n221 reads 'que se recojan las armas de las personas que se sirbieron de ellas para la Azonada del día 7 del pasado Abril y de los demas que las tengan sin los requisitos q. previenen las leyes, cuyas armas baluadas seran pagadas por c.ta del Gob.o'.",
+  "note": "REVERSED: arms are to be collected from those who USED them in the asonada. Payment is on the Government's account.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n220",
+  "leaves_read": [
+   "n220",
+   "n221"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca7-d382-n286",
+  "vol": "7",
+  "doc": "382",
+  "type": "catalog-correction",
+  "was": "Summary: 'The English frigate Venus anchored at Santa Bárbara ... under its captain (prefecto de Bengala)'; bracketed note that this 'resolves the Vénus of Doc 337'.",
+  "reads": "n286 (stamp 282) reads 'sobre el arribo de la Fragata Ynglesa \"Fenix\" á S.ta Barb.a ... la Fragata Ynglesa Fenix al mando del Cap. Moor y proced.te de Bengala ... prohibiéndoles al mismo tiempo reconociesen el terreno, paseos, venta y compra de efectos, ni introducciones de Ganado á bordo'.",
+  "note": "The ship is the Fénix (Phoenix), Captain Moore, come from Bengal; not the Venus. 'Prefecto de Bengala' is not on the leaf. The cross-reference to a 'Vénus' record rests on the misread name.",
+  "ia": "https://archive.org/details/168036075_79_9_2/page/n286",
+  "leaves_read": [
+   "n286"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca17-d385-n346",
+  "vol": "17",
+  "doc": "385",
+  "type": "reading",
+  "was": "Summary: 'the killing of [Santa] María, a Christian Indian ... Benhamito beat her and Simona finished the killing'; pp. 285–357.",
+  "reads": "n346-n347 read 'Causa contra Benbenuto y Simona ... por haber golpeado el primero á J.e M.a, cristiano de la misma Mis.n ... Fué el motivo q.e J.e M.a sacó á su mujer Simona al campo p.a castigarla; Benbenuto ... los seguía; J.e M.a comienza á pegar á Simona, esta pide auxilio, Benbenuto corre á salvarla ... Lo deja medio muerto y se vá, y Simona entónces lo acaba de matar ... pp 285-337'.",
+  "note": "The victim is José María, a man, Simona's husband, who had taken her out to beat her. Benbenuto, not Benhamito. Pages 285-337.",
+  "ia": "https://archive.org/details/168035972_79_19_2/page/n346",
+  "leaves_read": [
+   "n346",
+   "n347"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca34-d10-n4",
+  "vol": "34",
+  "doc": "10",
+  "type": "reading",
+  "was": "Record: author 'Sub-prefecto de Sta Bárbara'; dated 1840-07-14.",
+  "reads": "n4 (stamp 5) is headed '1840 = Angeles. Prefecto á Gefe Político' and reads 'Julio 11. A Sub-Prefecto de S.ta Barbara. Que recibió causa de reo Vicente Molina. p p 26-27'.",
+  "note": "The Prefect at Los Angeles writes TO the Sub-prefect of Santa Bárbara, on 11 July.",
+  "ia": "https://archive.org/details/168036072_80_16/page/n4",
+  "leaves_read": [
+   "n4"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca20-d107-n98",
+  "vol": "20",
+  "doc": "107",
+  "type": "catalog-correction",
+  "was": "Summary: 'a French-flag corsair brig (20 guns, Chileans aboard) ... called at SLO, San Juan Cap. & Ross'.",
+  "reads": "n98 (stamp 99) reads 'Barca \"Voluntaria\" dice q.e anda por la costa un bergantin corsario q.e entró á S. Luis Ob con bandera francesa y á S. Juan Cap.o con chilena; q.e tiene 20 cañones, y q.e de S. Juan solo le dicen q.e allí estuvo 3 horas, proced.e de Canton llendo p.a S. Blas y Méx.o'.",
+  "note": "Ross is not on the leaf. The brig flew French colours at San Luis Obispo and Chilean colours at San Juan Capistrano; nothing is said of Chileans aboard. The report comes from the bark Voluntaria.",
+  "ia": "https://archive.org/details/168035972_80_2_2/page/n98",
+  "leaves_read": [
+   "n98"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca2-d163-n303",
+  "vol": "2",
+  "doc": "163",
+  "type": "catalog-correction",
+  "was": "Summary: 'Royal determinations on desertion penalties: 1st/2nd desertion → public-works/presidio correction'; dated 1781-11-15.",
+  "reads": "n303 is headed '1781 = Noviembre 13 = S. Gabriel. Neve = Determinaciones Reales, sobre penas á los soldados delincuentes'. n304-n305: for soldiers who sell clothing or munitions, waste mess money, get drunk, attend forbidden games, cheat, or sleep out of barracks, 'la pena de un mes de (presidio) prision, y por la 2.a dos. Pero á los reincidentes, 3.a vez ... Consejo de Guerra ... obras públicas ó de Pres.o'.",
+  "note": "Desertion is not on these leaves. First offence one month's prison, second two; council of war and public works for the third. Heading date 13 November.",
+  "ia": "https://archive.org/details/168036075_79_4_2/page/n303",
+  "leaves_read": [
+   "n303",
+   "n304",
+   "n305"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca16-d102-n62",
+  "vol": "16",
+  "doc": "102",
+  "type": "reading",
+  "was": "Summary: 'order to prevent the dune-collapses (derrumbes de médanos) at the entrance of the castillo'.",
+  "reads": "n62 (stamp 63) reads 'Ord.n p.a q.e dé sus disposic.s p.a evitar q.e continúe el derrumbam.o de merlones, entrada del Castillo &.'",
+  "note": "Merlons (the battery's parapet blocks), not dunes. The Spanish phrase in the summary is not on the leaf.",
+  "ia": "https://archive.org/details/168035972_79_18_2/page/n62",
+  "leaves_read": [
+   "n62"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca27-d6-n7",
+  "vol": "27",
+  "doc": "6",
+  "type": "reading",
+  "was": "Record dated 1822-06-12; 'Luis Nicolás(?) & Guillermo Hartnell ... authorized to trade 2 years'.",
+  "reads": "n7 (stamp 8) reads '1822 Junio 19. Monterey ... una Comp.a Inglesa de Lima ... á los Comerciantes Luis Macala (McCulloph) y Guill.o P. Hartnell por tres años'.",
+  "note": "19 June. Three years. The name is written 'Macala' with 'McCulloph' above it.",
+  "ia": "https://archive.org/details/168036073_80_9_2/page/n7",
+  "leaves_read": [
+   "n7"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca6-d131-n125",
+  "vol": "6",
+  "doc": "131",
+  "type": "date",
+  "was": "Record gives the founding of Santo Tomás as 26 Apr 1791.",
+  "reads": "n125 reads 'Certifica que en el dia 24 de Abril del año 1791 se fundó la mision de S.to Tomas de Aquino en el parage llamado antes de S.n Solano'.",
+  "note": "Read here as 24 April (scale-2 image; the digit is formed like the 4 of '434' above it).",
+  "ia": "https://archive.org/details/168036075_79_8/page/n125",
+  "leaves_read": [
+   "n125"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca1-d120-n256",
+  "vol": "1",
+  "doc": "120",
+  "type": "reading",
+  "was": "Summary: gold duties '12% al introducirse en España'.",
+  "reads": "n257 reads '\"á un tres por ciento al tiempo de quintarse en sus dominios de América, y á un dos por ciento al de introducirse en los de España\"'.",
+  "note": "Two per cent on entry into Spain, not twelve.",
+  "ia": "https://archive.org/details/168036075_79_3_2/page/n257",
+  "leaves_read": [
+   "n257"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca26-d1213-n442",
+  "vol": "26",
+  "doc": "1213",
+  "type": "reading",
+  "was": "Summary: '15 cayucos rusos'; '(Set 30) reglamento de comercio + señales'.",
+  "reads": "n442 reads 'había 13 de dichas Canoas' and 'Nov. 30. Que por el Bergantin de comercio que estuvo últimamente en Monterey dirá á los Comand.tes de S.n Blas y Acapulco las señales de inteligencia que deberán ejecutar todos los buques'.",
+  "note": "13, not 15. 30 November. No trade regulation: a merchant brig carries the recognition signals.",
+  "ia": "https://archive.org/details/168036074_80_8_2/page/n442",
+  "leaves_read": [
+   "n442"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca3-d57-n75",
+  "vol": "3",
+  "doc": "57",
+  "type": "reading",
+  "was": "Summary: 'married Petra Rodríguez without license'.",
+  "reads": "n75 reads 'á José de la Cruz Galafate de ese Arcenal, con Petra Bojorquez del Rio de Mayo'.",
+  "note": "Petra Bojorquez.",
+  "ia": "https://archive.org/details/168036075_79_5_2/page/n75",
+  "leaves_read": [
+   "n75"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d198-n62",
+  "vol": "42",
+  "doc": "198",
+  "type": "date",
+  "was": "Record dated 1845-05-14; lists 'the Den family' among the rancheros.",
+  "reads": "n62 is headed '1845. (Mayo 17.) Sta Barb.a. Nicolas A. Den (juez 1.o) al secr.o del gob.no', with entries of 17 May, 24 April, 27 Feb and 24 May. The list of rancheros on n62-n63 contains no Den.",
+  "note": "17 May on the heading. Den writes the list; no Den is in it.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n62",
+  "leaves_read": [
+   "n62",
+   "n63"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca23-d148-n80",
+  "vol": "23",
+  "doc": "148",
+  "type": "reading",
+  "was": "Record dated 1783-01-13; a passage marked VERBATIM.",
+  "reads": "n80 reads '1783 - En.o 12 - Mont. ... en q.e le dice q.e p.r ser de oficio su correspond.a con los PP, se exime de pagar las cartas; pero q.e en virtud de R.l Orden 23 Oct.e 77, declaracion del Virey 26 Ab.l 1780, é instrucciones de Neve en vista de aquellas, no se puede admitir la idea del Presid.te; q.e ocurrirá á Comandante Gral. en consulta sobre el particular'.",
+  "note": "12 January. The 'verbatim' text departs from the leaf in four places; the true reading is given above. Fages rejects Serra's exemption and will consult the Comandante General.",
+  "ia": "https://archive.org/details/168036074_80_5_2/page/n80",
+  "leaves_read": [
+   "n80"
+  ],
+  "logged": "2026-12"
  }
 ]
