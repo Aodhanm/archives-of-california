@@ -5493,5 +5493,205 @@
    "n351"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca54-d135-n190",
+  "vol": "54",
+  "doc": "135",
+  "type": "date",
+  "was": "Dated 1803 (Aug 10, Madrid).",
+  "reads": "The heading reads '1802 = Agosto 10 = Madrid / Pedro Ceballos al Virey de Nueva España = Real Orden, sobre el asunto anterior.' The royal order on foreign whalers smuggling in the South Sea, communicated to the King's minister in the United States 'para que prevenga á aquel Gobierno que se procederá á vías de hecho contra los que aportaren á nuestras Colonias', is dated 10 August 1802. The digit was checked on an enlarged crop.",
+  "note": "1803 → 1802. The two ships named in the order as seized are not securely read on this leaf; the catalogue's 'Ulises' and 'Stefan' are unconfirmed and left as they are.",
+  "ia": "https://archive.org/details/bancarchca_81_16/page/n190",
+  "leaves_read": [
+   "n190",
+   "n191"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca19-d55-n48",
+  "vol": "19",
+  "doc": "55",
+  "type": "catalog-correction",
+  "was": "Dated 1827-07-30. Expenses $31,584; draughts on the Comisaría de Occidente $5,205; tonnage $2,116; San Blas $1,571; Loreto $1,757; Jefe Político $1,572; payroll $49,564; total cost 'approaches $128,000/yr'; Herrera suspended 26 Oct 1827; pp. 671–676.",
+  "reads": "n48 heading: '1829 = Jul 30 = S. Diego. Sin firma (Echeandía). Estado de ingresos y egresos de ramos de Hacienda pública ... Año de 1828.' n49: 'Idem de toneladas 2146', 'Libramient.s girados contra la Comis.a de Occ. 3205', 'Préstamos de particulares 693', 'Suma $24503'. n50: 'Gefe Político 1372', 'Inf.a perman.e de S Blas 1371', 'Loreto destacada en fronteras 1737'. n51: 'Suma $31384 ... Resulta de diferencia $6881'; Herrera 'desde el día 26 de Sbre de 1827'. n53: 'el total de $49959'; 'pasa muy proximam.e de 123 mil pesos'. n54: 'pp 671-8'.",
+  "note": "Dated 30 July 1829, not 1827. Expenses 31,384 (income 24,503 plus deficit 6,881). Draughts 3,205. Tonnage 2,146. San Blas 1,371, Loreto 1,737, Jefe Político 1,372. Military total 49,959. About 123,000 pesos. Herrera stopped on 26 September 1827. Pages 671-8.",
+  "ia": "https://archive.org/details/168035972_80_1_2/page/n48",
+  "leaves_read": [
+   "n48",
+   "n49",
+   "n50",
+   "n51",
+   "n52",
+   "n53",
+   "n54"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca12-d483-n400",
+  "vol": "12",
+  "doc": "483",
+  "type": "reading",
+  "was": "Summary: 'arrived at San Luis for water (permitted)'; 'pilot/interpreter John Elliot de Castro'; '~18 assembled'; 'the captain escaped to sea'; 'the pilot Anastasio offered $2,000'.",
+  "reads": "n400 reads 'arrivó bergantin de los Rusos \"Ilmania\"; q.e quizo hacer agua y no le permitió; su Cap.n Guillermo, sobrecargo Juan Elliot de Castro; piloto Antípatro, hijo del Gob.r de Nolasca' and 'q.e forma un total de 14'. n401 reads 'el Cap.n se salvó á nado' and 'Antípatro, piloto del buque, ofrece $2000 p.r libertad de Elliot, á un soldado; éste no acepta'.",
+  "note": "REVERSED: watering was NOT permitted. Elliot was supercargo; the pilot was Antípatro. 14 men, not about 18. The captain escaped by swimming. The expediente runs n400-n401.",
+  "ia": "https://archive.org/details/168036075_79_14/page/n400",
+  "leaves_read": [
+   "n400",
+   "n401"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d470-n331",
+  "vol": "63",
+  "doc": "470",
+  "type": "reading",
+  "was": "Summary: 'José Aznar'; 'leased ... for 9 years at $325'; 'withdrew from the concern in June 1848 delivering to Aznar all the effects'; 'deputy in the Assembly of 1848 & 46'; 'sold by la Prisa [Pico]'.",
+  "reads": "n333 (stamp 331) reads 'Narciso Botello states that he, Botello, and José Arnaz leased in partnership the mission of San Buenaventura for nine years in Dec. 1845, that he withdrew from the concern in June 1846 delivering to said Arnaz all the papers'. n334 reads 'deputy in the assembly of 1845 and 46 ... certain missions had been sold by Pio Pico'.",
+  "note": "José Arnaz, not Aznar. Leased in Dec. 1845; no rent is stated. Withdrew June 1846, handing over the papers. Assembly of 1845 and 46. 'Pio Pico' is written out. The dossier begins on n333; n331-n332 hold unrelated entries.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n331",
+  "leaves_read": [
+   "n331",
+   "n332",
+   "n333",
+   "n334",
+   "n335",
+   "n336"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d473-n335",
+  "vol": "63",
+  "doc": "473",
+  "type": "reading",
+  "was": "Summary: 'Ortega regrets to interfere with the civil dept'; 'Aznar'; signers 'E. Addison, Diego Roth[?], Nic. A. Den, Guillº Barns ... F.M. Covarrubias'.",
+  "reads": "n337 (stamp 335) reads 'that he [Stevenson] regrets to interfere with the civil dep.t of his Dist; and that as he (Carrillo) has more than once refused to obey his orders, more especially in the matter of the alcalde of San Buenav.a, if it is again repeated he will suspend his functions and ask from Gov. Mason his removal from office' and '1848 June 5 Sta Barb.a. E. Ardisson, Diego Scott, Nic.s A. Den, Guill.o G. Dana, Carlos A. Carrillo, José Carrillo, Anastasio Carrillo, J. M. Covarrubias'.",
+  "note": "It is Stevenson who regrets interfering, and Carrillo whom he threatens to suspend. Arnaz. Signers: Ardisson, Scott, Den, Dana, three Carrillos, J. M. Covarrubias. The dispute begins at the foot of n336.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n336",
+  "leaves_read": [
+   "n336",
+   "n337",
+   "n338"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca33-d208-n222",
+  "vol": "33",
+  "doc": "208",
+  "type": "reading",
+  "was": "Summary dates the first block 1838 and the register 1838–1844; names 'Alejandro Pérez', 'Patricio Duvall', 'Guillermo Dickey', 'Roberto Bernise', 'William Frame', 'Eugene Pryor', 'William Brugge', 'Eliab Grimes'.",
+  "reads": "n222 (stamp 220): the year is written '1832' with '42' pencilled above; n223 is headed '1832' likewise. Names read 'Alejandro Frere, Am.o', 'Patricio Durek, Irlandes', 'Guill.o Dike, Irlandes', 'Roberto Bernie, Am.o' (n222); 'Guill.o Frare, Irlandes', 'Eugenio Frayer, Aleman' (n223); 'D.n Elias Grimes, Am.o', 'Guill.o Frugge, Aleman' (n224).",
+  "note": "The opening year is 1832 on the leaf, corrected in pencil to 42 (1842); it is not 1838. Names as Savage wrote them are given above; identifications with known settlers are the reader's to make.",
+  "ia": "https://archive.org/details/168036073_80_15/page/n222",
+  "leaves_read": [
+   "n222",
+   "n223",
+   "n224"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca57-d131-n149",
+  "vol": "57",
+  "doc": "131",
+  "type": "reading",
+  "was": "Summary quotes «el gobierno de Sitka, el Emperador de Rusia» and «la nueva marcación»; dated 1841-03-11.",
+  "reads": "n150 (stamp 151) reads 'la resolucion tomada por el gobierno de S.M. el emperador de Rusia para abandonar el establecimiento de Ros'. n151 reads 'la nueva demarcacion'. The entry is headed only '1841 = México. Jimenez al Gobr de Calif.a = Desocupacion del establecimiento de Roz'; the 11 March date stands on the two short entries above it on n149. n150 also orders a prefect or subprefect named. Cite 'p.s 211-217'.",
+  "note": "'S.M.' (Su Majestad), not Sitka: the decision is the Emperor's government's. The Desocupación entry carries no day or month.",
+  "ia": "https://archive.org/details/bancarchca_81_19/page/n149",
+  "leaves_read": [
+   "n149",
+   "n150",
+   "n151",
+   "n152"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca17-d331-n276",
+  "vol": "17",
+  "doc": "331",
+  "type": "reading",
+  "was": "Summary: 'the image of San Luis'; 'excrement on canes in the sacristy'; declarations sent '18 Nov 1819'; order quoted 'hará V. que pase con algunos á destruir aquellos intereses'.",
+  "reads": "n278 reads 'la efigie de un crucifijo, y la del Señor San José, la del Santo niño hechos pedazos, y en la sacristía unos basines con inmundicias'. n282 reads 'bueno será que V. pase con algunos á destruir aquellos intereses p.a que los enemigos no se apoderen de ellos'. n284 reads 'El 18 de En.o 1819 pasó el Cap.n Argüello todas las declaraciones al Gob.r'.",
+  "note": "San José, not San Luis. Basins, not canes. 18 January 1819. The order says 'bueno será que' (it would be well that).",
+  "ia": "https://archive.org/details/168035972_79_19_2/page/n276",
+  "leaves_read": [
+   "n276",
+   "n277",
+   "n278",
+   "n279",
+   "n280",
+   "n281",
+   "n282",
+   "n283",
+   "n284"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca27-d320-n299",
+  "vol": "27",
+  "doc": "320",
+  "type": "reading",
+  "was": "Summary: 'Young's Americans join Mission San José's Indian alcalde Francisco Ximénez, who raised a 450-man gentile-auxiliary army'; captain 'Huyumecsepa'; quotes 'solo les daban muchos azotes'.",
+  "reads": "n301-n302: the alcalde went first with 450 gentile auxiliaries, was driven off with eleven wounded, then sought the Americans, whose captain 'le dió 11 americanos para que le acompañaran'. n302 names the captain 'Huyumegepa' and reads 'en la Mision no les daban mas que muchas [word unclear] flechas', a passage where the copy seems to drop text.",
+  "note": "The Americans lent 11 men for a second attempt; they were not part of the 450. The quoted 'azotes' is not legible on the scale-2 image; check the leaf before quoting it.",
+  "ia": "https://archive.org/details/168036073_80_9_2/page/n299",
+  "leaves_read": [
+   "n299",
+   "n300",
+   "n301",
+   "n302",
+   "n303"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca6-d235-n310",
+  "vol": "6",
+  "doc": "235",
+  "type": "date",
+  "was": "Summary: 'per Arrillaga's order of 23 de Julio'.",
+  "reads": "n310 reads 'la órden del Gob. Arrillaga, q.e previene se examine al reo (en 22 de Julio)'.",
+  "note": "22 July, not 23.",
+  "ia": "https://archive.org/details/168036075_79_8/page/n310",
+  "leaves_read": [
+   "n310"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca60-d111-n242",
+  "vol": "60",
+  "doc": "111",
+  "type": "catalog-correction",
+  "was": "Summary quotes 'las dos proposiciones q.e el Sr Dn Carlos Carrillo presentó á [la] corporacion el 3 del mismo mes' and calls the entry 'THE MISSING FIRST TERM of the ayuntamiento chain', linked to a 2 August 1834 decree; '940 inhabitants'.",
+  "reads": "n242 holds only Carrillo's two propositions, ending 'siendo asi q.e el de St.a Barbara tiene 940, segun ultimo padron. p. 452.' The quoted sentence and the links are from other records, not this leaf. The law cited counts 'vecinos'.",
+  "note": "The quotation and the chain are cross-references to other records. 940 is a count under a law about vecinos, not stated as inhabitants.",
+  "ia": "https://archive.org/details/bancarchca_82_02/page/n242",
+  "leaves_read": [
+   "n242"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca14-d471-n116",
+  "vol": "14",
+  "doc": "471",
+  "type": "catalog-correction",
+  "was": "Summary: 'works at Bodega still being pushed in late Sept 1793, after Matute had refused the establishment'.",
+  "reads": "n116 reads only 'Pide se envie una lancha esquifada, de competente arqueo, p.a trasportar maderas al P.to de Bodega, con el objeto de dar fin á las obras' and the note on the five English prisoners.",
+  "note": "Matute and his refusal are not on this leaf; that clause is the cataloguer's context.",
+  "ia": "https://archive.org/details/168036075_79_16_2/page/n116",
+  "leaves_read": [
+   "n116"
+  ],
+  "logged": "2026-12"
  }
 ]
