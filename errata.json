@@ -6871,5 +6871,203 @@
    "n149"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca13-d134-n116",
+  "vol": "13",
+  "doc": "134",
+  "type": "date",
+  "was": "Dated 1816-05-18.",
+  "reads": "n116 (stamp 117) reads '1816 = Marzo 18 = Sta Bárbara. José de la Guerra y N. al Gob. Sola = Llegada de la \"Lidia\" con prisioneros'.",
+  "note": "18 March 1816, not 18 May. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036075_79_15_2/page/n116",
+  "leaves_read": [
+   "n116"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca62-d297-n300",
+  "vol": "62",
+  "doc": "297",
+  "type": "date",
+  "was": "Dated 1826-02; summary calls it the Lidia causa of 1826.",
+  "reads": "n300 (stamp 278, hand 57) reads '1816 - Feb.o 19 - Mont. (Pres.o) José M.a Estudillo - Causa seguida á Enrique Garcelas, Capitan de la Goleta Lidia' and 'á 19 dias del mes de Febrero del año de 1816'.",
+  "note": "19 February 1816, not 1826. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/bancarchca_82_04/page/n300",
+  "leaves_read": [
+   "n300"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca27-d99-n93",
+  "vol": "27",
+  "doc": "99",
+  "type": "date",
+  "was": "Dated 1825-12-06; ship 'Tomasa(?)'.",
+  "reads": "n93 (stamp 96, hand 95) reads '1825 Setiembre 6 Monterey. José M.a Herrera á Luis Ant.o Argüello. Sobre prohibicion de desembarque de efectos en otro Puerto ... de la frag.ta Inglesa Tomasa Novvbona'.",
+  "note": "6 September 1825, not 6 December. The ship is written 'Tomasa Novvbona' (the Thomas Nowlan, on the registry's identification). Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036073_80_9_2/page/n93",
+  "leaves_read": [
+   "n93"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca20-d45-n64",
+  "vol": "20",
+  "doc": "45",
+  "type": "reading",
+  "was": "Summary: 'will send 200 fanegas of grain/seeds for the brig Caledonia'.",
+  "reads": "n64 (stamp 65) reads 'mandará p.a el Bergantin \"Calcedonia\" de D. José Steele $200 en semillas. Enumera estas.'",
+  "note": "$200 worth of seeds, not 200 fanegas. The brig is written 'Calcedonia'. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168035972_80_2_2/page/n64",
+  "leaves_read": [
+   "n64"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca55-d338-n291",
+  "vol": "55",
+  "doc": "338",
+  "type": "page-system",
+  "was": "Leaf pin n291.",
+  "reads": "The entry '1816. = Abril 16 = Mont. Sola á Vecinos, Mariano Castro, Ygnacio Ortega y vecindario del Pueblo de S.n José - Sobre composicion de Caminos ... p p 537-38' is on n290 (stamp 291). n291 (stamp 292) holds Solá's circular of 8 October 1818 on the pirate ships.",
+  "note": "The document is one leaf before the linked image. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/bancarchca_81_17/page/n290",
+  "leaves_read": [
+   "n290",
+   "n291"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca6-d255-n323",
+  "vol": "6",
+  "doc": "255",
+  "type": "page-system",
+  "was": "Leaf pin n323.",
+  "reads": "The letter ends at the top of n324 (stamp 324, hand 140): '... yendo en la 1.a el Alferez Habilitado D. Ildefonso Bernal, p.a encargarse del cargamento ... p. 332.'",
+  "note": "The letter runs n323–n324. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036075_79_8/page/n323",
+  "leaves_read": [
+   "n323",
+   "n324"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca5-d204-n200",
+  "vol": "5",
+  "doc": "204",
+  "type": "page-system",
+  "was": "Leaf pin n200; orig p.352-56.",
+  "reads": "The Loreto account closes on n212 (stamp 211, hand 209): 'Resumen. Importa la Data 145.347.7.6½; Idem el Cargo 144.527.3.7; Diferencia al fabor del Abilitado 820.3.11½ ... R.l Presidio de Loreto Dic.re 31 de 1789. pp. 357-61.'",
+  "note": "The account runs on to n212, and its last pages are 357-61. It is dated 31 December 1789 at its close. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036075_79_7/page/n212",
+  "leaves_read": [
+   "n212"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca12-d485-n402",
+  "vol": "12",
+  "doc": "485",
+  "type": "reading",
+  "was": "Summary: 'the 11-presidio Habilitación receiving ~$2,000+ in effects; satisfaction given in Sinaloa re Noé'.",
+  "reads": "n402 (stamp 395, hand 392) reads '1815 - Junio 7 - S.a Bárb.a. José Argüello al Mariscal de Campo José de la Cruz. Q.e no de Eayrs, sino de Noé, fué de q.n la Habil.n de los 4 Pres.s recibió efectos por 2 mil y tantos pesos, q.e se entregaron en Libranzas contra la Habilitac.n Gral á favor del mismo Noé. (Es copia). p 1403.'",
+  "note": "The habilitación of the four presidios (not eleven). The goods came from Noé, not Eayrs, and were paid in libranzas on the Habilitación General; Sinaloa is not on the leaf. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036075_79_14/page/n402",
+  "leaves_read": [
+   "n402"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca12-d484-n402",
+  "vol": "12",
+  "doc": "484",
+  "type": "date",
+  "was": "Dated 1815-10-27.",
+  "reads": "n402 reads '1815 - Obre 29 = S. Diego. Ign.o Martinez, Franc.o M.a Ruiz al Gob.r. Le ceden su dro p.a q.e nombre en Guad.a un Hab.o Gral con un aumento á su sueldo de $1000 y de $500 p.a su trasporte. pp 1400-2.'",
+  "note": "29 October 1815. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036075_79_14/page/n402",
+  "leaves_read": [
+   "n402"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca47-d705-n161",
+  "vol": "47",
+  "doc": "705",
+  "type": "page-system",
+  "was": "Orig p.317.",
+  "reads": "n161 (stamp 158, hand 107) reads '1827 Nov. 14 Monterey. Echeandia. Pase á Sta Cruz á la frag. americana \"Franklin\" p.a embarcar cueros de res. p. 319.'",
+  "note": "Page 319. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036065_81_9_2/page/n161",
+  "leaves_read": [
+   "n161"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d83-n22",
+  "vol": "42",
+  "doc": "83",
+  "type": "date",
+  "was": "Year given as 1839.",
+  "reads": "n22 (stamp 23, hand 22) is headed '1829 = Monterey. José Estrada al Com.te Gen.l'; this entry: Mayo 20, p. 323-326 (4 doc.).",
+  "note": "1829, not 1839. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n22",
+  "leaves_read": [
+   "n22"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d84-n22",
+  "vol": "42",
+  "doc": "84",
+  "type": "date",
+  "was": "Year given as 1839.",
+  "reads": "n22 (stamp 23, hand 22) is headed '1829 = Monterey. José Estrada al Com.te Gen.l'; this entry: Mayo 19, p. 327.",
+  "note": "1829, not 1839. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n22",
+  "leaves_read": [
+   "n22"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d85-n22",
+  "vol": "42",
+  "doc": "85",
+  "type": "date",
+  "was": "Year given as 1839.",
+  "reads": "n22 (stamp 23, hand 22) is headed '1829 = Monterey. José Estrada al Com.te Gen.l'; this entry: Mayo 22, p. 328.",
+  "note": "1829, not 1839. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n22",
+  "leaves_read": [
+   "n22"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca42-d86-n22",
+  "vol": "42",
+  "doc": "86",
+  "type": "date",
+  "was": "Year given as 1839.",
+  "reads": "n22 (stamp 23, hand 22) is headed '1829 = Monterey. José Estrada al Com.te Gen.l'; this entry: '1829 = Junio 17 = S. Luis. Fr. Luis Ant.o al Com.te Gen.l. Cuentas'.",
+  "note": "1829, not 1839. Reported by the ships-registry leaf pass of 2026-12-23 and confirmed here from the leaf. The writer is Fr. Luis Antonio at San Luis.",
+  "ia": "https://archive.org/details/168036068_81_4/page/n22",
+  "leaves_read": [
+   "n22"
+  ],
+  "logged": "2026-12"
  }
 ]
