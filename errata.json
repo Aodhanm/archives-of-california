@@ -6407,5 +6407,20 @@
    "n281"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca63-d294-n195",
+  "vol": "63",
+  "doc": "294",
+  "type": "page-system",
+  "was": "Leaf pin n195–197; Sav p. 194.",
+  "reads": "The letter '1848 - Julio 28 - Sta Barb.a. E. Ardisson al Gob. R. B. Mason. Sobre injurias q.e le ha hecho el Com.te del punto sospechándolo cómplice del robo de un cañon' begins in the middle of n196, which carries stamp 195 and hand 195. Leaf n195 (stamp 194) holds three other entries: Bandini, 11 May 1848 (d293); '1848 - Ag.to 16 - Sta Barb.a. Pedro C. Carrillo, al Com.te Militar del punto. - Renuncia su empleo si no se le da una satisfaccion'; and '1848 - Julio 21 - Sta Barb.a. E. Ardisson, Alcalde 2.o á Francis J. Lippitt, Cap.n Com.te del punto - Le dá p.r suspendido p.r un insulto q.e se le hizo', which runs onto the top of n196.",
+  "note": "The document begins one leaf after the linked image, on Savage p. 195. The Carrillo letter of 16 August and the Ardisson letter of 21 July 1848 on n195 have no catalogue record. First reported by the ships-registry check of 2026-12-23 and confirmed here from the leaves. Pin and page fields left for a batched correction.",
+  "ia": "https://archive.org/details/bancarchca_82_05/page/n196",
+  "leaves_read": [
+   "n195",
+   "n196"
+  ],
+  "logged": "2026-12"
  }
 ]
