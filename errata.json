@@ -3888,8 +3888,8 @@
   "doc": "1014",
   "type": "catalog-correction",
   "was": "Summary: 'aprueba el arresto de los 14 extranjeros por la escolta de San Juan Capistrano'.",
-  "reads": "The leaf reads FOUR, not fourteen. Arrillaga's letterbook: 'Enterado de haberse aprehendido á los cuatro prisioneros Anglo-Americanos de la Fragata Peacock' (Jun 30 1806), then 'Aprobando el arresto de los 4 extrangeros por la Escolta de San Juan Capistrano' (Jul 1). The four Peacock Anglo-Americans are the four foreigners arrested.",
-  "note": "14 → 4; the Peacock here is an American otter-trade vessel, not the later USS Peacock.",
+  "reads": "The leaf reads FOUR, not fourteen. Arrillaga's letterbook: 'Enterado de haberse aprehendido á los cuatro prisioneros Anglo-Americanos de la Fragata Peacock' (Jun 30 1806), then 'Aprobando el arresto de los 4 extrangeros por la Escolta de San Juan Capistrano' (Jul 1). The two entries sit one above the other on the leaf; that the four Peacock prisoners and the four foreigners arrested are the same men is an inference from that, not something the leaf states.",
+  "note": "14 → 4 (re-read 2026-12-25, the numeral is a plain 4). That this Peacock is an American otter-trade vessel, not the later USS Peacock, comes from outside the leaf.",
   "ia": "https://archive.org/details/168036074_80_8_2/page/n274",
   "leaves_read": [
    "n274"
