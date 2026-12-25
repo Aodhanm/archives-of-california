@@ -7099,5 +7099,19 @@
    "n152"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca50-d471-n420",
+  "vol": "50",
+  "doc": "471",
+  "type": "reading",
+  "was": "Summary: '97 horses, 343 mares'.",
+  "reads": "n420 (stamp 421): 'se repartieron á 343 indios del nuevo pueblo de S.n Rafael 463 borregos, 828 borregas, 97 caballos, y 342 yeguas en la proporcion de 2 borregos, 3 borregas y 2 bestias caballares á cada uno (ó casi á cada uno) pp. 915=24'.",
+  "note": "342 mares, not 343. The figure 343 is the number of Indians; the summary repeated it for the mares. Reported by the maps tab on 2026-12-25 and confirmed on the leaf the same day.",
+  "ia": "https://archive.org/details/bancarchca_81_12/page/n420",
+  "leaves_read": [
+   "n420"
+  ],
+  "logged": "2026-12"
  }
 ]
