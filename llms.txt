@@ -17,7 +17,7 @@ Coyne, Aodhan. Archives of California: A Documentary Calendar of the Savage Tran
 ## Sister sites (same author, same sourcing standard)
 - https://ranchos.archivesofcalifornia.com/ · Ranchos of California: register of all Spanish & Mexican land grants (672 grants, 535 mapped; diseños, grantee dynasties, cattle brands). DOI 10.5281/zenodo.22185500
 - https://ships.archivesofcalifornia.com/ · California Ship Registry, 1769–1846: vessel arrivals to the Californias. DOI 10.5281/zenodo.22105908
-- https://maps.archivesofcalifornia.com/ · Atlas of Alta California: interactive, source-cited cartography (military engagements, lumber ports, map collection).
+- https://maps.archivesofcalifornia.com/ · Atlas of Alta California: interactive, source-cited maps (military engagements, lumber ports, map collection).
 - https://aodhancoyne.com/ · the author. ORCID https://orcid.org/0009-0002-8630-3768
 
 ## Terms the sources use (helpful for queries)
