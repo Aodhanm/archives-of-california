@@ -7069,5 +7069,35 @@
    "n22"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca8-d188-n138",
+  "vol": "8",
+  "doc": "188",
+  "type": "date",
+  "was": "Dated 1796-02-23; orig p.436–447; author 'José Beltrán, SD'.",
+  "reads": "n138 (stamp 142, hand 141) opens with the copyist's note '(Segun como comienza este documento que copio, le faltaria el principio)' and has no heading of its own. The text closes on n141 (stamp 145, hand 144): 'Contaduria mayor y audiencia de Cuentas 7 de Marzo de 1796 = Beltran. (Es copia Mexico 21 de Marzo de 1796) Bonilla. pp. 481-485'.",
+  "note": "The report is signed 7 March 1796 at the Contaduría mayor in Mexico and certified 21 March 1796; its pages are 481-485. The record's date of 23 February and pages 436-447 are not on these leaves. The copyist says the beginning of the document is missing. Found while re-checking the constructed block d165-d197 (2026-12-24); the summary's content was not re-read in full.",
+  "ia": "https://archive.org/details/168036075_79_10/page/n141",
+  "leaves_read": [
+   "n138",
+   "n141"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca8-d198-n150",
+  "vol": "8",
+  "doc": "198",
+  "type": "page-system",
+  "was": "Dated 1795; orig p.491–517.",
+  "reads": "n150 (stamp 154, hand 153) reads '1796 = Abril 11 = Contaduria mayor de Cuentas. (Firmado): José María Beltran. (Es copia certificada por Bonilla con fecha: Mexico 11 de Mayo 1796). Lista de efectos. Nota de los Generos de la Fragata \"Aranzazú\" que su Com.te el Ten.te de la misma clase D.n Juan Bautista Matute franqueó á los Presidios de la Nueva California en el año de 1795.' It closes on n152 (stamp 156, hand 155): 'Importa trecientos ochenta y ocho pesos dos reales catorce mrs ... 11 de Abril de 1796 = José María Beltran ... pp. 516-517 (Deberia ser 516 á 519; pero van 2 ojas sin compaginacion)'.",
+  "note": "The list is dated 11 April 1796 (it concerns goods supplied in 1795) and its pages are 516-517, not 491-517. The top of n150 carries the close of an earlier entry at p. 515. The summary's contents agree with the leaf.",
+  "ia": "https://archive.org/details/168036075_79_10/page/n150",
+  "leaves_read": [
+   "n150",
+   "n152"
+  ],
+  "logged": "2026-12"
  }
 ]
