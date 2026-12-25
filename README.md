@@ -30,7 +30,7 @@ A searchable, item-level **calendar (finding aid) of the Archives of California*
 
 Selected documents have a full transcription, translation and editorial note (`transcriptions/`, `expanded/`). Records whose counterparts or originals survive in other archives (AGN Mexico City, AGI Seville, History San José) show an "Other archives" panel (`crossrefs.json`).
 
-**Sister sites:** [Ranchos of California](https://ranchos.archivesofcalifornia.com/) · [California Ship Registry, 1769–1846](https://ships.archivesofcalifornia.com/) · [California History Maps](https://maps.archivesofcalifornia.com/)
+**Sister sites:** [Ranchos of California](https://ranchos.archivesofcalifornia.com/) · [California Ship Registry, 1769–1846](https://ships.archivesofcalifornia.com/) · [Atlas of Alta California](https://maps.archivesofcalifornia.com/)
 
 ## ✅ Accuracy and corrections
 
