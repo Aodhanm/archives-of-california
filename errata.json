@@ -4693,7 +4693,7 @@
   "type": "reading",
   "was": "Summary: the bandit gang led by 'Bramilla'; 'Fernando Ficat (Sta Bárbara)'; 'a monte gambling-house raid'.",
   "reads": "The leaf reads 'la gavilla de ladrones que capitanea Escamilla' and 'Fernando Tico al Com.te Gral = Quejas contra un sargento de caballería ... dispuso una diversion en su casa, que consistió en un juego de monte de $20 el capital'.",
-  "note": "Escamilla, not Bramilla. Fernando Tico, not Ficat. The game was a private one in Tico's own house. A third entry between the two (Guillermo Cota to Echeandía, 17 Oct 1829, pp. 263-4) is not in the record.",
+  "note": "Escamilla, not Bramilla. Fernando Tico, not Ficat. The game was a private one in Tico's own house. A third entry between the two (Guillermo Cota to Echeandía, 17 Oct 1829, pp. 263-4) is not in the record. Re-read 2026-12-25. Escamilla is clear. In the surname the capital can be read T or F in this hand; 'Tico' is preferred, and it is a known Santa Bárbara name, but that support comes from outside the leaf. The Tico entry is headed '1825 = Novbre 25 = Sta Bárbara'.",
   "ia": "https://archive.org/details/168036068_81_4/page/n531",
   "leaves_read": [
    "n531"
@@ -4759,7 +4759,7 @@
   "type": "reading",
   "was": "Place 'Martínez'; ships printed as 'Okhotsk'[?] and 'Kiakhta'; 'transhipment of cargo at SF on the 1st–2nd'.",
   "reads": "The leaf reads '1829. En. 23. S. Diego' and 'los buques rusos \"Opska\" y \"Kiata\" y como permitió contra la ley trasbordase carga el 1.o al 2.o en el p.to de S.n Fr.co'.",
-  "note": "Dated at San Diego. The names as written are Opska and Kiata. 'el 1.o al 2.o' reads as from the first ship to the second, not as dates.",
+  "note": "Dated at San Diego. The names as written are Opska and Kiata. 'el 1.o al 2.o' reads as from the first ship to the second, not as dates. Re-read 2026-12-25. The two ship names are hard to read; 'Opska' and 'Kiata' are best readings, not certain ones (the first could be 'Ofoska', the second 'Kidta'). San Diego, 23 January and 'el 1.o al 2.o' are clear.",
   "ia": "https://archive.org/details/168036065_81_10/page/n68",
   "leaves_read": [
    "n68"
@@ -4920,7 +4920,7 @@
   "type": "reading",
   "was": "Summary: Gentile Indian 'el Salvo'[?].",
   "reads": "The leaf reads 'el Indio gentil Nere ó el Calvo, que conduce la Concepcion'.",
-  "note": "Nere, or el Calvo.",
+  "note": "Nere, or el Calvo. Re-read 2026-12-25. 'el Calvo' and 'que conduce la Concepcion' are clear. The first name is four letters, N-e-?-e: 'Neve' or 'Nere'; on the enlarged crop the third letter looks more like v.",
   "ia": "https://archive.org/details/168036075_79_9_2/page/n15",
   "leaves_read": [
    "n15"
@@ -4933,8 +4933,8 @@
   "doc": "1517",
   "type": "reading",
   "was": "Headline 'VANCOUVER DESERTERS NAMED'; quotes 'Antº, Juan Manuel José y á Robert Espang'.",
-  "reads": "The leaf reads 'se descuenten á Ant.o Juan, Manuel José y á Robert Esping los $421 que se dieron á desertores de Vancouver'.",
-  "note": "The names as written are Antonio Juan, Manuel José and Robert Esping. The leaf says the sum given to Vancouver's deserters is to be deducted from these three; that they are those deserters is a reading, not a statement on the leaf.",
+  "reads": "The leaf reads 'se descuenten á Ant.o Juan, Manuel José y á Robert Espring los $421 que se dieron á desertores de Vancouver'.",
+  "note": "The names as written are Antonio Juan, Manuel José and Robert Espring. The leaf says the sum given to Vancouver's deserters is to be deducted from these three; that they are those deserters is a reading, not a statement on the leaf. Re-read 2026-12-25. The surname has an r: 'Espring' on an enlarged crop; the first version of this erratum gave 'Esping'.",
   "ia": "https://archive.org/details/168036074_80_5_2/page/n515",
   "leaves_read": [
    "n515"
@@ -4993,7 +4993,7 @@
   "type": "reading",
   "was": "Summary: 'Revilla Gigedo approved Goycoechea's tobacco accounts (1789)'; orig. blank.",
   "reads": "The leaf reads '1789 = Octubre 19 = Mexico. Conde de Revilla Gigedo á P. Fages = Recibió las cuentas de tabacos de Felipe Goycoechea. p. 50'.",
-  "note": "Received, not approved. 19 October 1789, p. 50; Sal's filiación is p. 49.",
+  "note": "Received, not approved. 19 October 1789, p. 50; the entry above it, Hermenegildo Sal's filiación of the soldier Miguel Gerónimo Archuleta, is p. 49.",
   "ia": "https://archive.org/details/bancarchca_81_16/page/n290",
   "leaves_read": [
    "n290"
