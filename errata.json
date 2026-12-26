@@ -3929,9 +3929,9 @@
   "vol": "63",
   "doc": "492",
   "type": "catalog-correction",
-  "was": "Victim named 'Agustín Olvera'.",
-  "reads": "The leaf names the victim Agustín Dávila (Benjamin Foxen, English, tried for the killing). Savage wrote the killing '22 de Mayo de 1848', a slip for 1844 (the accusation was made 5 Apr 1848, the special tribunal named 11 May 1848).",
-  "note": "Victim Olvera → Dávila; and the '1848' death date is a Savage slip for 1844.",
+  "was": "Summary: Foxen 'accused of having killed ... Agustín Dávila on 22 May 1844 at the house of the Mission of Sta Inés'; 'a retrospective murder trial (an 1844 killing tried under the American military govt)'; judges 'Pedro Carrillo & Everardo Addison'. An earlier version of the record named the victim 'Agustín Olvera'.",
+  "reads": "n353 reads: 'Proceso contra Benjamin Foxon acusado de homicidio. El 11 de Mayo de 1848 se reunieron Pedro Carrillo y Estevan Ardisson nombrados Jueces para formar tribunal especial que juzgue á Julian Foxon acusado de haber matado \"voluntaria maliciosa é ilegalmente\" á Agustin Dávila el dia 22 de Marzo de 1848 en ó cerca de la Mision de Sta Inés; segun la acusacion hecha por el Gob.r Mason en 5 de Abril.'",
+  "note": "The killing is dated 22 March 1848 on the leaf, seven weeks before the tribunal met: not May, not 1844, and not a retrospective trial. 'In or near' the mission, not at its house. The second judge is Estevan Ardisson. The victim is Dávila. CORRECTED 2026-12-25: the first version of this erratum misread 'Marzo' as 'Mayo' and called the year a slip by Savage for 1844; both were my errors, and the wrong date had reached the summary. Savage's date is consistent as written.",
   "ia": "https://archive.org/details/bancarchca_82_05/page/n353",
   "leaves_read": [
    "n353"
