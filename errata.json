@@ -5715,8 +5715,8 @@
   "doc": "382",
   "type": "catalog-correction",
   "was": "Summary: 'The English frigate Venus anchored at Santa Bárbara ... under its captain (prefecto de Bengala)'; bracketed note that this 'resolves the Vénus of Doc 337'.",
-  "reads": "n286 (stamp 282) reads 'sobre el arribo de la Fragata Ynglesa \"Fenix\" á S.ta Barb.a ... la Fragata Ynglesa Fenix al mando del Cap. Moor y proced.te de Bengala ... prohibiéndoles al mismo tiempo reconociesen el terreno, paseos, venta y compra de efectos, ni introducciones de Ganado á bordo'.",
-  "note": "The ship is the Fénix (Phoenix), Captain Moore, come from Bengal; not the Venus. 'Prefecto de Bengala' is not on the leaf. The cross-reference to a 'Vénus' record rests on the misread name.",
+  "reads": "n286 (stamp 282) reads 'sobre el arribo de la Fragata Ynglesa \"Fenix\" á S.ta Barb.a ... la Fragata Ynglesa Fenix al mando del Cap. Mayor y proced.te de Bengala ... prohibiéndoles al mismo tiempo reconociesen el terreno, paseos, venta y compra de efectos, ni introducciones de Ganado á bordo'.",
+  "note": "The ship is the Fénix (Phoenix), come from Bengal; not the Venus. The captain's name is written 'Mayor' (re-read on an enlarged crop, 2026-12-25); that this stands for an English name such as Moore is an inference, and the first version of this erratum wrongly quoted the leaf as 'Moor'. 'Prefecto de Bengala' is not on the leaf. The cross-reference to a 'Vénus' record rests on the misread name.",
   "ia": "https://archive.org/details/168036075_79_9_2/page/n286",
   "leaves_read": [
    "n286"
