@@ -4178,7 +4178,7 @@
   "doc": "136",
   "type": "catalog-correction",
   "was": "Summary: 'free of duties (per the 1-Oct-1778 Reglamento)' and closes 'the economic-development decree behind the later Cal. hemp program'; orig. p.445–454.",
-  "reads": "n253 reads 'Reglam.to de 12 de Octubre de 1778'. The seven leaves hold the bando and its endorsements only; nothing on them mentions California hemp or a later program. The leaves give pp 445-451 for the manuscript bando and pp 452-457 for the printed copy read at San Gabriel on 14 Nov 1781.",
+  "reads": "n253 reads 'Reglam.to de 12 de Octubre de 1778'. The seven leaves hold the bando and its endorsements only; the bando is about flax and hemp in general ('todo el lino y cáñamo que se produzca en los dominios de América') and names neither California nor any later program. The leaves give pp 445-451 for the manuscript bando and pp 452-457 for the printed copy read at San Gabriel on 14 Nov 1781.",
   "note": "Reglamento date 1 Oct → 12 Oct 1778. The closing clause is the cataloguer's interpretation, not document content. Pages 445-457; two Savage entries are merged in this record.",
   "ia": "https://archive.org/details/168036075_79_4_2/page/n251",
   "leaves_read": [
@@ -4649,8 +4649,8 @@
   "doc": "746",
   "type": "catalog-correction",
   "was": "Summary closes 'escort/remount logistics for the governor's northbound journey'; author 'N. (¿Noriega?) [incoming governor, en route]'.",
-  "reads": "The leaf reads 'N. (¿Noriega?) al Comand.te de Sta Bárbara. Sobre auxilios' and nothing about whose journey it is. '(¿Noriega?)' is Savage's own guess at the writer.",
-  "note": "The governor's-journey reading is the cataloguer's inference, not on the leaf.",
+  "reads": "The entry (8 Sept 1794, San Fernando) reads 'N. (¿Noriega?) al Comand.te de Sta Bárbara. Sobre auxilios. Que inmediatamente envie á S.n Diego un Cabo y nueve hombres con 24 bestias aparejadas, un arriero y 30 caballos mansos, de género = Que la adjunta carta p.a el Comand.te de Monterey pide el mismo ausilio que debe hallarse en San Luis el dia 10 ó 12.' It does not say whose journey the animals are for. The next entry on the same leaf (6 Oct 1794, San Diego) has N. sending 'su equipage (de N.)' on with the soldier Higuera, to be taken to Monterey. '(¿Noriega?)' is Savage's own guess at the writer.",
+  "note": "Corrected 2026-12-25 after reading the entry below: the catalogue's reading that the aid is for N.'s own journey north has support on the leaf (his baggage goes on to Monterey a month later), though this entry does not state it. That N. is the incoming governor is not on the leaf. An earlier version of this erratum called the whole journey reading unsupported; that was too strong.",
   "ia": "https://archive.org/details/168036074_80_5_2/page/n278",
   "leaves_read": [
    "n278"
