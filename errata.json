@@ -4616,8 +4616,8 @@
   "doc": "29",
   "type": "reading",
   "was": "Summary: tonnage on the vessel 'Cadiac' (Kodiak, 172 t, $430).",
-  "reads": "At full scale the line reads 'id de toneladas. B.n A[u/n]der. 172 ton.s 430': an abbreviated brig's name beginning with A. It is not 'Cadiac'.",
-  "note": "The name 'Cadiac' and the Kodiak identification are not supported by the leaf. The true name is uncertain (Auder or Ander). Original pages 184-5.",
+  "reads": "The line reads 'id de toneladas. B.n Andes. 172 ton.s 430': a brig's name beginning with A. It is not 'Cadiac'.",
+  "note": "The name 'Cadiac' and the Kodiak identification are not supported by the leaf. Second read 2026-12-28 on an enlarged crop: the name is most likely 'Andes' (the last letter matches the final s of 'toneladas'); the third letter could be u or n. Earlier wording gave 'Auder or Ander'. Original pages 184-5.",
   "ia": "https://archive.org/details/168036069_81_3/page/n29",
   "leaves_read": [
    "n29",
@@ -4632,7 +4632,7 @@
   "type": "reading",
   "was": "Summary: 'co-accused Gerónimo, Nepomuceno, et al.'",
   "reads": "n125 reads 'no conoce á Nepomucena ni al Padre de esta, ni á Fernando, ni á Toribio Rodriguez' and 'Juan, padre de Nepomucena'. Gerónimo is 'el acusado'.",
-  "note": "Nepomucena is a woman, confronted with the accused Gerónimo; the leaf does not call her or her father accused. The brief is pp. 650-52.",
+  "note": "Nepomucena is a woman; the leaf does not call her or her father accused. Second read 2026-12-28: an earlier version of this note said she was confronted with Gerónimo. The leaf says the opposite: the defender complains that the confrontations did not set Nepomucena against Gerónimo ('en estas confrontaciones no se hizo se rebatiesen tanto á Nepomucena con Geronimo, por la liga que esta confiesa tenia con él'). She admits a tie ('liga') with him. The brief is pp. 650-52.",
   "ia": "https://archive.org/details/168036072_80_16/page/n122",
   "leaves_read": [
    "n122",
