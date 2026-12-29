@@ -6258,7 +6258,7 @@
   "type": "reading",
   "was": "Summary: 'situado for the year for the company & artisans $24,435'.",
   "reads": "n94 reads 'Situado de este año para la Comp.a y artesanos $22435'; n95 totals the data at $24108 and the presidio's debt at about $1,67x.",
-  "note": "22,435, not 24,435 (22,435 plus the debt gives the 24,108 total).",
+  "note": "22,435, not 24,435. Second read 2026-12-28, with the column added up: the four data lines on n95 (8190.4, 8607.2, 1144.7, 6166) come to the stated 24,108, and 24,108 less 22,435 is 1,673, which matches the 'Queda debiendo' figure (1671 or 1674 on the leaf) to within three pesos. 24,435 would leave the presidio in credit, not in debt.",
   "ia": "https://archive.org/details/168035972_79_18_2/page/n94",
   "leaves_read": [
    "n94",
