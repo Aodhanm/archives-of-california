@@ -94,7 +94,7 @@ function render(push){
   $('pos').textContent = `leaf n${leaf} of 0–${v.leaves-1}`;
   $('prev').disabled = leaf <= 0;
   $('next').disabled = leaf >= v.leaves - 1;
-  $('cataloglink').href = `/catalog/ca-${vol}.html`;
+  $('cataloglink').href = `/volumes/ca-${vol}.html`;
   $('ialink').href = `https://archive.org/details/${v.id}/page/n${leaf}`;
   $('fullres').href = imgURL(vol, leaf, true);
   document.title = `C-A ${vol} leaf n${leaf} · Archives of California`;
