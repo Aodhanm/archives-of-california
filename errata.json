@@ -7157,5 +7157,65 @@
    "n68"
   ],
   "logged": "2026-12"
+ },
+ {
+  "key": "ca56-d470-n414",
+  "vol": "56",
+  "doc": "470",
+  "type": "catalog-correction",
+  "was": "petition to remove the current Alcalde 'por el despotismo conque desempeña su empleo'",
+  "reads": "The quotation was not on the leaf. n414 (stamp 415), second entry, reads «Piden se destituya al actual Alcalde, por el despotismo conque se conduce en su empleo». The verb «desempeña» does not occur. The summary now gives the leaf's wording.",
+  "note": "Found by the leaf check of 2026-10-21 and read again on 2026-12-29 before the summary was changed. One reader each time, not blind.",
+  "ia": "https://archive.org/details/bancarchca_81_18/page/n414",
+  "leaves_read": [
+   "n414"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca56-d294-n260",
+  "vol": "56",
+  "doc": "294",
+  "type": "catalog-correction",
+  "was": "the mission has barely enough for the Community, 'los indios se pasan' (desert)",
+  "reads": "The quotation was not on the leaf and its gloss reversed the sense. n260 (stamp 261) to n261 (stamp 262) reads «hay poco y apenas alcanzará para la cosecha; y así deseo que no vuelva la lancha hasta entonces por que los indios se quejan que les quitan su trigo», and the next words say they are hungry (two readers differ on whether the pronoun is «ellos» or «ellas»): the Indians complain that their wheat is taken and that they are hungry; nothing is said of desertion, and «cosecha» is the harvest, not the community. The summary is corrected. Two fields of this record are still wrong and not yet changed: the leaf heading reads «1825.- Marzo 22.- S. José» (the record says 22 May; the entry above it on the leaf is headed «Mayo 13»), and the leaf closes «p. 685» (the record says 686).",
+  "note": "Found by the leaf check of 2026-10-21 and read again on 2026-12-29 before the summary was changed. One reader each time, not blind.",
+  "ia": "https://archive.org/details/bancarchca_81_18/page/n260",
+  "leaves_read": [
+   "n260",
+   "n261"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca56-d51-n26",
+  "vol": "56",
+  "doc": "51",
+  "type": "catalog-correction",
+  "was": "a royalist inscription 'R.V.G.D.' ...; the friars 'sentían falta á nuestra Religión' at separation from Spanish rule",
+  "reads": "Neither quotation was on the leaf. n27 (stamp 28) reads «en cuyo cielo había esta inscripcion, [three underlined characters, each with a full stop]. hice algunos esfuerzos para borrarla con la punta de la Espada, pero me fué imposible, por estar muy elevada», and then «En la Mision de la Soledad tube igual contienda con el Pad.e Fr. Juan Sancho ... llegó hasta el estremo de decirme que habiamos faltado á nuestra Religion y deber separandonos de la dominacion Española». The inscription has three characters, not four letters; they are not read with confidence and are not printed here. The remark is Fr. Juan Sancho's alone, not 'the friars'. The summary is corrected. Still unchanged: the place field says 'Reservado', which is the document's classification, not a place.",
+  "note": "Found by the leaf check of 2026-10-21 and read again on 2026-12-29 before the summary was changed. One reader each time, not blind.",
+  "ia": "https://archive.org/details/bancarchca_81_18/page/n27",
+  "leaves_read": [
+   "n27"
+  ],
+  "logged": "2026-12"
+ },
+ {
+  "key": "ca56-d254-n226",
+  "vol": "56",
+  "doc": "254",
+  "type": "catalog-correction",
+  "was": "14-month contract ... (up to 22/day, ~66 taken) — Martínez left 'ni un solo pelo de nutria' ... cabo José Rodríguez court-martial",
+  "reads": "The quotation was not on the leaves, and three statements beside it were wrong. n226 (stamp 227), item 5, 26 Jan 1824: the neophyte Pomponio of Mission San Francisco, «sentenciado á muerte por Consejo de guerra», was handed to cabo José Rodríguez in irons under six soldiers; no court-martial of Rodríguez is recorded. n227 (stamp 228), item 9: «once cayucos del Presidio de Ross ... la contrata de los cuatro meses del p.te año» (four months, not fourteen), with eight more expected. n228 (stamp 229), item 10, a quoted letter: «el total de 22 ese dia y despues llegaron 3 formando el total de 25 ... no tengo en mi poder ni un pelo de nutria, pues no ha habido pesca particular»; there is no daily rate and no figure of 66. n229 (stamp 230), item 14: 20 cayucos «no habian encontrado ni una sola nutria, regresandose el mismo dia para la Bodega». The summary is corrected on these points. Its ship names and its other items have not been re-read for this correction.",
+  "note": "Found by the leaf check of 2026-10-21 and read again on 2026-12-29 before the summary was changed. One reader each time, not blind.",
+  "ia": "https://archive.org/details/bancarchca_81_18/page/n226",
+  "leaves_read": [
+   "n226",
+   "n227",
+   "n228",
+   "n229"
+  ],
+  "logged": "2026-12"
  }
 ]
